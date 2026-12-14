@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bengaluru Grocery Price Watch</title>
+<style>
+:root{color-scheme:light;--ink:#13253a;--muted:#4c6274;--line:#d9e3eb;--paper:#f2f6f9;--teal:#00675f;--dark:#142d42;--soft:#e9f6f3}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.46 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:var(--dark);color:white;border-bottom:4px solid #2bd4ba}.hero,main{max-width:1220px;margin:auto;padding:24px clamp(14px,4vw,40px)}
+.brand{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.14em;color:#b2ebdf;margin:0 0 9px}
+h1{font-size:clamp(30px,5vw,47px);margin:0;font-weight:740;line-height:1.1;letter-spacing:-.04em}.hero p:last-child{color:#e0ebf0;margin:11px 0 0}
+h2{font-size:21px;line-height:1.15;margin:0 0 8px;letter-spacing:-.025em}p{margin:8px 0}.muted,.meta{color:var(--muted);font-size:14px}.meta{margin:0}
+.controls{display:grid;grid-template-columns:1fr 1.5fr 1.15fr .8fr;gap:14px;margin-bottom:16px}
+label{font-size:14px;font-weight:700;display:block;margin-bottom:5px}select,input{display:block;width:100%;min-width:0;min-height:44px;padding:8px 10px;background:white;border:1px solid #a6b8c6;border-radius:7px;color:var(--ink);font:inherit}select:focus,input:focus{outline:3px solid #0b897e;outline-offset:2px}
+.kpis{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:13px;margin-bottom:16px}
+.card,.pane{background:white;border:1px solid var(--line);border-radius:11px;padding:17px;min-width:0}.card strong{display:block;font-size:clamp(20px,3vw,29px);color:var(--dark);line-height:1.16;overflow-wrap:anywhere;margin-top:5px;letter-spacing:-.025em}.card:first-child{border-left:4px solid var(--teal)}
+.grid{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-bottom:15px}.wide{grid-column:1/-1}.table-wrap{overflow:auto}.table-wrap:focus{outline:2px solid var(--teal)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}th,td{text-align:right;padding:10px 7px;border-bottom:1px solid var(--line);white-space:nowrap}th{font-size:13px;color:var(--muted)}th:first-child,td:first-child{text-align:left;white-space:normal}tbody tr:first-child{background:var(--soft)}tbody tr:last-child td{border-bottom:none}
+.chart-filter{max-width:300px;margin:10px 0 8px}.chart-filter select{font-size:14px;min-height:37px}#chart svg{display:block;width:100%;height:auto;overflow:visible}#legend{display:flex;flex-wrap:wrap;gap:5px 14px;font-size:13px;margin-top:6px}.swatch{display:inline-block;width:10px;height:10px;background:var(--swatch);margin-right:6px}
+.note{background:#eef4f7;border-left:3px solid #819aaf;padding:8px 12px;color:#334e61;border-radius:3px;font-size:14px}.missing{overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding-top:10px}.sk{position:absolute;left:-999px}.sk:focus{left:12px;top:10px;padding:8px;background:white;color:black;z-index:1}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}}@media(max-width:470px){.kpis{grid-template-columns:1fr 1fr}.card:first-child{grid-column:1/-1}.controls{gap:8px}.pane{padding:13px}}
+</style></head>
+<body><a href="#dashboard" class="sk">Skip to analysis</a>
+<header><div class="hero"><p class="brand">Wholesale sourcing / Karnataka <span id="snapshot-period"></span></p><h1>Bengaluru Grocery Price Watch</h1><p>Compare market prices and estimated transport for one purchase delivered to <span id="destination">Bengaluru</span>.</p></div></header>
+<main id="dashboard">
+<section aria-label="Dashboard filters" class="controls">
+<div><label for="vegetable">Vegetable</label><select id="vegetable"></select></div>
+<div><label for="series">Variety and grade</label><select id="series"></select></div>
+<div><label for="date">Reporting date</label><select id="date"></select></div>
+<div><label for="quantity">Quantity (kg)</label><input id="quantity" type="number" min="1" max="500" step="1" value="100"></div>
+</section>
+<section class="kpis" aria-label="Sourcing summary" aria-live="polite">
+<div class="card"><p class="meta">Lowest estimated total</p><strong id="winner">—</strong><p class="meta" id="winnerinfo"></p></div>
+<div class="card"><p class="meta">Estimated total cost</p><strong id="total">—</strong><p class="meta" id="totalinfo"></p></div>
+<div class="card"><p class="meta">Comparable markets</p><strong id="coverage">—</strong><p class="meta" id="coverageinfo"></p></div>
+</section>
+<div class="grid">
+<section class="pane wide"><h2>Market comparison</h2><p class="muted">Only prices reported on the selected date for the same variety and grade are ranked.</p>
+<div class="table-wrap" tabindex="0" aria-label="Scrollable market cost table"><table><thead><tr><th scope="col">Market</th><th scope="col">Price / kg</th><th scope="col">Produce</th><th scope="col">Transport*</th><th scope="col">Total*</th></tr></thead><tbody id="ranks"></tbody></table></div>
+<p id="missing" class="muted missing"></p></section>
+<section class="pane"><h2>Price history</h2><p class="muted">Reported wholesale modal price per kg. Missing observations are not filled in.</p><div class="chart-filter"><label for="chart-market">Market (price history only)</label><select id="chart-market"></select></div><div id="chart"></div><div id="legend" aria-label="Chart legend"></div></section>
+<section class="pane"><h2>When is the farther market worth it?</h2><p id="switch"></p><h2 style="margin-top:23px">Historical check</h2><p id="history"></p><p class="note">*Transport is an assumption for one vehicle load, not a live quote. Historical results use these same assumptions and are estimates, not observed savings. Confirm the price, available quantity and transport before buying.</p></section>
+</div>
+<footer><p class="muted">Source: <a href="https://data.gov.in/resource/current-daily-price-various-commodities-various-markets-mandi" rel="noreferrer">AGMARKNET wholesale market prices</a>. Reporting dates are historical; this copy does not refresh. Each vegetable is ranked separately.</p></footer>
+</main>
+<script id="dataset" type="application/json">__GROCERY_DATA__</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const data = JSON.parse($("dataset").textContent);
+const name = (a,b) => a.localeCompare(b,"en-IN");
+const asMoney = new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:2,minimumFractionDigits:0});
+const num = new Intl.NumberFormat("en-IN",{maximumFractionDigits:2});
+const dayLabel = iso => new Date(iso+"T00:00:00Z").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
+const money = n => asMoney.format(n);
+const marketList = data.markets.filter(m => m.market && m.transport !== null && Number.isFinite(Number(m.transport)) && Number(m.transport)>=0);
+const markets = new Map(marketList.map(m => [m.market,m]));
+const colors = ["#087a70","#2852ae","#a3480a","#8b3187","#545f12","#64588c","#9c3343"];
+const capacity = Math.max(1,Number(data.capacity)||500);
+const prices = data.prices.filter(p => /^\d{4}-\d\d-\d\d$/.test(p.date) && Number(p.price)>0 && p.market && p.vegetable);
+const years=[...new Set(prices.map(p=>p.date.slice(0,4)))].sort();
+if(years.length){
+  const period=years.length===1?years[0]:years[0]+"–"+years[years.length-1];
+  $("snapshot-period").textContent=" / "+period+" historical snapshot";
+}
+const seriesKey = p => JSON.stringify([p.variety,p.grade]);
+const seriesLabel = p => (p.variety||"Variety not recorded")+" / "+(p.grade||"Grade not recorded");
+const crops = [...new Set(prices.map(p=>p.vegetable))].sort(name);
+$("destination").textContent = data.destination || "Bengaluru";
+$("quantity").max = capacity;
+$("quantity").value = Math.min(100,capacity);
+
+function options(el,values){
+  el.replaceChildren(...values.map(([value,label])=>new Option(label,value)));
+  el.disabled = values.length===0;
+}
+function marketRows(rows,qty){
+  // A conflicting quote is ineligible, rather than giving the market a price chosen by the app.
+  const byMarket = new Map();
+  for(const p of rows){
+    if(!markets.has(p.market)) continue;
+    if(!byMarket.has(p.market)) byMarket.set(p.market,new Set());
+    byMarket.get(p.market).add(Number(p.price));
+  }
+  return [...byMarket].filter(([,v])=>v.size===1).map(([market,values])=>{
+    const p = [...values][0], m = markets.get(market), transport = Number(m.transport);
+    return {market,district:m.district,price:p,transport,produce:qty*p,total:Math.round((qty*p+transport)*100)/100};
+  }).sort((a,b)=>a.total-b.total||name(a.market,b.market));
+}
+function selectedRows(){
+  return prices.filter(p=>p.vegetable===$("vegetable").value && seriesKey(p)===$("series").value);
+}
+function dateGroups(rows){
+  const groups=new Map();
+  for(const p of rows){
+    if(!groups.has(p.date)) groups.set(p.date,[]);
+    groups.get(p.date).push(p);
+  }
+  return groups;
+}
+function selectSeries(){
+  let groups = new Map();
+  for(const p of prices.filter(p=>p.vegetable===$("vegetable").value)){
+    const key=seriesKey(p);
+    if(!groups.has(key)) groups.set(key,{label:seriesLabel(p),rows:[]});
+    groups.get(key).rows.push(p);
+  }
+  // Put the best-covered comparable series first so the initial view is useful.
+  options($("series"),[...groups].map(([key,g])=>[key,g.label,[...dateGroups(g.rows).values()].filter(row=>marketRows(row,1).length>=2).length]).sort((a,b)=>b[2]-a[2]||name(a[1],b[1])));
+  selectDate();
+}
+function selectDate(){
+  const groups=dateGroups(selectedRows());
+  const days=[...groups.keys()].sort().reverse();
+  const oldFocus=$("chart-market").value;
+  const eligibleMarkets=[...new Set(selectedRows().filter(p=>markets.has(p.market)).map(p=>p.market))].sort(name);
+  options($("chart-market"),[["","All markets"],...eligibleMarkets.map(m=>[m,m])]);
+  $("chart-market").value=eligibleMarkets.includes(oldFocus)?oldFocus:"";
+  const eligible=day=>marketRows(groups.get(day),1).length;
+  options($("date"),days.map(d=>[d,dayLabel(d)+(eligible(d)<2?" · not comparable":"")]));
+  if(days.length) $("date").value=days.find(d=>eligible(d)>=2)||days[0];
+  render();
+}
+const svg = (tag, attr={}, label="") => {
+  const el=document.createElementNS("http://www.w3.org/2000/svg",tag);
+  for(const [k,v] of Object.entries(attr)) el.setAttribute(k,String(v));
+  if(label) el.textContent=label;
+  return el;
+};
+function chart(rows,focus){
+  $("chart").replaceChildren(); $("legend").replaceChildren();
+  const viewRows=[...dateGroups(rows)].flatMap(([date,ps])=>marketRows(ps,1).map(p=>({...p,date})));
+  if(!viewRows.length){ $("chart").textContent="No eligible price history for these filters."; return; }
+  const groups=new Map();
+  for(const p of viewRows){
+    if(!groups.has(p.market)) groups.set(p.market,[]);
+    groups.get(p.market).push(p);
+  }
+  const dates=[...new Set(viewRows.map(p=>p.date))].sort();
+  const t = d => new Date(d+"T00:00:00Z").valueOf();
+  const x = d => 56 + ((t(d)-t(dates[0])) / (t(dates[dates.length-1])-t(dates[0]) || 1))*458;
+  const lo0=Math.min(...viewRows.map(p=>p.price)), hi0=Math.max(...viewRows.map(p=>p.price));
+  const pad=(hi0-lo0)*.10||Math.max(1,hi0*.1), lo=Math.max(0,lo0-pad), hi=hi0+pad;
+  const y=p=>185-(p-lo)/(hi-lo)*154;
+  const plot=svg("svg",{viewBox:"0 0 544 218",role:"img","aria-label":"Historical modal price per kilogram by market. Use reporting date to inspect exact values."});
+  for(let i=0;i<=4;i++){
+    const a=lo+(hi-lo)*i/4;
+    plot.append(svg("line",{x1:56,x2:514,y1:y(a),y2:y(a),stroke:"#d9e3eb"}), svg("text",{x:48,y:y(a)+4,"text-anchor":"end",fill:"#4c6274","font-size":12},num.format(a)));
+  }
+  if(focus && focus>=dates[0] && focus<=dates[dates.length-1]) plot.append(svg("line",{x1:x(focus),x2:x(focus),y1:26,y2:185,stroke:"#536d80","stroke-dasharray":"4 4"}));
+  const ticks=[...new Set([dates[0],dates[Math.floor((dates.length-1)/2)],dates[dates.length-1]])];
+  ticks.forEach(d=>plot.append(svg("text",{x:x(d),y:208,"text-anchor":d===ticks[0]?"start":d===ticks[ticks.length-1]?"end":"middle",fill:"#4c6274","font-size":11},dayLabel(d))));
+  [...groups].sort(([a],[b])=>name(a,b)).forEach(([market,points],i)=>{
+    const color=colors[i%colors.length], sorted=points.sort((a,b)=>a.date.localeCompare(b.date));
+    let prev=null;
+    for (const d of sorted){
+      // Keep long reporting gaps visible instead of drawing through them.
+      if(prev && (t(d.date)-t(prev.date))/86400000<=7) plot.append(svg("line",{x1:x(prev.date),y1:y(prev.price),x2:x(d.date),y2:y(d.price),stroke:color,"stroke-width":2}));
+      const dot=svg("circle",{cx:x(d.date),cy:y(d.price),r:d.date===focus?4:2.3,fill:color});
+      dot.append(svg("title",{},market+" · "+dayLabel(d.date)+" · "+money(d.price)+"/kg")); plot.append(dot); prev=d;
+    }
+    const item=document.createElement("span"), swatch=document.createElement("span");
+    swatch.className="swatch";swatch.style.setProperty("--swatch",color);swatch.setAttribute("aria-hidden","true");
+    item.append(swatch,document.createTextNode(market));$("legend").append(item);
+  });
+  $("chart").append(plot);
+}
+function breakEven(local, ranked){
+  if(!local) return "The Bengaluru benchmark has no comparable price on this date, so there is no local break-even comparison.";
+  const alternatives=ranked.filter(m=>m.market!==local.market).sort((a,b)=>a.transport-b.transport||name(a.market,b.market));
+  if(!alternatives.length) return "At least two comparable markets are needed.";
+  const text=[];
+  for(const m of alternatives){
+    const difference=local.price-m.price;
+    if(difference<=0) continue;
+    const q=(m.transport-local.transport)/difference;
+    if(q>=capacity) continue;
+    if(q<=0) text.push(m.market+" has a lower estimated cost throughout the allowed range.");
+    else text.push(m.market+" becomes cheaper than "+local.market+" above "+num.format(q)+" kg.");
+  }
+  return text.length?text.join(" "):"No market with a lower price per kg beats "+local.market+" within one "+num.format(capacity)+" kg load under these transport assumptions.";
+}
+function backtest(groups,focus,qty,base){
+  if(!base) return "No Bengaluru benchmark market is configured.";
+  let days=0, wins=0, savings=0;
+  for(const [date,rows] of groups){
+    if(date>=focus) continue;
+    const rank=marketRows(rows,qty), local=rank.find(r=>r.market===base.market);
+    if(rank.length<2||!local) continue;
+    const saved=Math.max(0,local.total-rank[0].total);
+    savings+=saved;days++;if(saved>=.01) wins++;
+  }
+  if(!days) return "No earlier dates with both "+base.market+" and an eligible alternative for this variety and grade.";
+  return "For "+num.format(qty)+" kg, a lower estimated cost was available than "+base.market+" on "+wins+" of "+days+" earlier comparable reporting dates. Estimated savings across those dates: "+money(savings)+".";
+}
+function render(){
+  const rows=selectedRows(), groups=dateGroups(rows), date=$("date").value;
+  const qty=Math.max(1,Math.min(capacity,Math.round(Number($("quantity").value)||1)));
+  const onDate=groups.get(date)||[], rank=marketRows(onDate,qty), winner=rank.length>=2?rank[0]:null;
+  const namesWithoutQuote=marketList.filter(m=>!rank.some(r=>r.market===m.market)).map(m=>m.market);
+  const explicitBaseline=data.baselineByVegetable?.[$("vegetable").value];
+  const base=explicitBaseline ? (markets.get(explicitBaseline)||null) :
+    marketList.find(m=>m.baseline===true)||marketList.find(m=>/bengaluru urban|bangalore urban/i.test(m.district))||marketList.find(m=>/bengaluru|bangalore/i.test(m.district))||null;
+  $("winner").textContent=winner?(rank[1].total===winner.total?"Tie":winner.market):"No comparison";
+  $("winnerinfo").textContent=winner?(rank[1].total===winner.total?rank.filter(r=>r.total===winner.total).map(r=>r.market).join("; "):winner.district||""):"At least two comparable reported prices are needed.";
+  $("total").textContent=winner?money(winner.total):"—";
+  $("totalinfo").textContent=num.format(qty)+" kg, with estimated transport";
+  $("coverage").textContent=rank.length+" / "+marketList.length;
+  $("coverageinfo").textContent=date?dayLabel(date):"No reporting dates";
+  $("ranks").replaceChildren(...rank.map(r=>{
+    const tr=document.createElement("tr");
+    for(const value of [r.market,money(r.price),money(r.produce),money(r.transport),money(r.total)]){
+      const td=document.createElement("td");td.textContent=value;tr.append(td);
+    }
+    return tr;
+  }));
+  if(!rank.length){const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=5;td.textContent="No eligible quotes on this date.";tr.append(td);$("ranks").append(tr);}
+  $("missing").textContent=namesWithoutQuote.length?"Not ranked: "+namesWithoutQuote.join("; ")+". No single comparable quote for this date.":"";
+  $("switch").textContent=!base?"No Bengaluru benchmark market is configured.":breakEven(rank.find(r=>r.market===base.market),rank);
+  $("history").textContent=backtest(groups,date||"0000",qty,base);
+  const focus=$("chart-market").value;
+  chart(focus?rows.filter(r=>r.market===focus):rows,date);
+}
+$("vegetable").addEventListener("change",selectSeries);
+$("series").addEventListener("change",selectDate);
+$("date").addEventListener("change",render);
+$("chart-market").addEventListener("change",render);
+$("quantity").addEventListener("input",render);
+$("quantity").addEventListener("change",()=>{ $("quantity").value=Math.max(1,Math.min(capacity,Math.round(Number($("quantity").value)||1)));render(); });
+options($("vegetable"),crops.map(v=>[v,v]));
+if(crops.includes("Tomato")) $("vegetable").value="Tomato";
+selectSeries();
+</script></body></html>
