@@ -1,0 +1,1491 @@
+source_state,source_district,source_market,vegetable,variety,grade,arrival_date,min_inr_per_quintal,max_inr_per_quintal,modal_inr_per_quintal
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-01,1000.0,2000.0,1500.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-01,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-01,3000.0,4000.0,3500.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-01,3000.0,4400.0,3600.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-01,3500.0,5000.0,4000.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-01-01,3000.0,4200.0,3500.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-02,1000.0,2000.0,1500.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-02,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-02,3000.0,4000.0,3500.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-02,3000.0,4400.0,3600.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-02,3500.0,5000.0,4000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-01-02,2500.0,4000.0,3000.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-03,1000.0,2000.0,1400.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-03,2000.0,2800.0,2200.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-03,2800.0,3600.0,3200.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-03,3000.0,4000.0,3400.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-03,3000.0,4500.0,3500.0
+Karnataka,Kolar,Chintamani,Onion,Local,FAQ,2025-01-03,2000.0,4000.0,3000.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-04,1000.0,2000.0,1400.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-04,2000.0,2800.0,2200.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-04,2800.0,3600.0,3200.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-04,3000.0,4000.0,3400.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-04,3500.0,4000.0,3800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-01-05,2500.0,3500.0,3000.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-06,1000.0,2000.0,1400.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-06,2000.0,2800.0,2200.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-06,2800.0,3600.0,3200.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-06,3000.0,4000.0,3400.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-06,3500.0,5000.0,4000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-01-06,2000.0,4000.0,3000.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-07,1000.0,2000.0,1400.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-07,2000.0,2800.0,2200.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-07,2800.0,3600.0,3200.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-07,3000.0,4000.0,3400.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-07,3500.0,5000.0,4000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-01-07,2000.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-08,3500.0,5000.0,4000.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-01-08,3000.0,5000.0,4500.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-09,1000.0,1800.0,1400.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-09,1800.0,2200.0,2000.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-09,2200.0,2600.0,2300.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-09,2000.0,3000.0,2600.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-09,3500.0,5000.0,4000.0
+Karnataka,Kolar,Chintamani,Onion,Local,FAQ,2025-01-09,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-10,1000.0,1800.0,1400.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-10,1800.0,2200.0,2000.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-10,2200.0,2600.0,2300.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-10,2000.0,3000.0,2600.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-10,3500.0,5000.0,4000.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-11,3500.0,5000.0,4000.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-13,3500.0,5000.0,4000.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-14,3500.0,5000.0,4000.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-15,1500.0,2000.0,1700.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-15,2000.0,2500.0,2200.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-15,2500.0,3000.0,2800.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-15,2000.0,3400.0,2800.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-15,3500.0,5000.0,4000.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-01-15,3000.0,4000.0,3600.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-16,1500.0,2000.0,1700.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-16,2000.0,2500.0,2200.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-16,2500.0,3000.0,2800.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-16,2000.0,3400.0,2800.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-17,1500.0,2000.0,1700.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-17,2000.0,2500.0,2200.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-17,2500.0,3000.0,2800.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-17,2000.0,3400.0,2800.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-17,1200.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-18,1500.0,2000.0,1700.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-18,2000.0,2500.0,2200.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-18,2500.0,3000.0,2800.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-18,2000.0,3400.0,2800.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-18,3000.0,4000.0,3500.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-01-18,3000.0,3900.0,3400.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-20,1500.0,2000.0,1700.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-20,2000.0,2500.0,2200.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-20,2500.0,3000.0,2800.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-20,2000.0,3400.0,2800.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-20,2000.0,5000.0,4000.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-21,1000.0,2000.0,1500.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-21,2000.0,2800.0,2300.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-21,2800.0,3200.0,3000.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-21,3000.0,3600.0,3200.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-21,2500.0,5000.0,3500.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-22,1000.0,2000.0,1500.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-22,2000.0,2800.0,2300.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-22,2800.0,3200.0,3000.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-22,3000.0,3600.0,3200.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-22,2500.0,5000.0,3500.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-23,1500.0,2500.0,2000.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-23,2500.0,3200.0,3000.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-23,3200.0,4000.0,3400.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-23,3000.0,4000.0,3500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-23,3000.0,5000.0,4000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-01-23,2500.0,3000.0,2700.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-24,1500.0,2500.0,2000.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-24,2500.0,3200.0,3000.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-24,3200.0,4000.0,3400.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-24,3000.0,4000.0,3500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-24,3000.0,5000.0,4000.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-25,3000.0,5000.0,4000.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-27,800.0,1500.0,1200.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-27,1500.0,2500.0,2300.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-27,2500.0,3200.0,2800.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-27,2500.0,3400.0,2800.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-27,3000.0,5000.0,4500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-01-27,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-28,800.0,1500.0,1200.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-28,1500.0,2500.0,2300.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-28,2500.0,3200.0,2800.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-28,2500.0,3400.0,2800.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-28,3500.0,5000.0,4000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-01-28,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-29,800.0,1500.0,1200.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-29,1500.0,2500.0,2300.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-29,2500.0,3200.0,2800.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-29,2500.0,3400.0,2800.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-01-30,800.0,1500.0,1200.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-01-30,1500.0,2500.0,2300.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-01-30,2500.0,3200.0,2800.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-01-30,2500.0,3400.0,2800.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-01-30,3000.0,5000.0,4000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-01-30,1800.0,3000.0,2200.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,Ref grade-1,2025-01-31,800.0,1500.0,1200.0
+Karnataka,Bangalore,Bangalore,Onion,Local,Ref grade-1,2025-01-31,1500.0,2500.0,2300.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,Ref grade-1,2025-01-31,2500.0,3200.0,2800.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,Ref grade-1,2025-01-31,2500.0,3400.0,2800.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Ref grade-1,2025-01-31,3000.0,5000.0,4000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Ref grade-1,2025-01-31,2000.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Ref grade-1,2025-02-01,1800.0,3000.0,2400.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Ref grade-1,2025-02-01,2000.0,3000.0,2500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Ref grade-1,2025-02-02,2000.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Ref grade-1,2025-02-03,1500.0,4000.0,2800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Ref grade-1,2025-02-03,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,Ref grade-1,2025-02-04,800.0,1500.0,1200.0
+Karnataka,Bangalore,Bangalore,Onion,Local,Ref grade-1,2025-02-04,1500.0,2500.0,2300.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,Ref grade-1,2025-02-04,2500.0,3200.0,2800.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,Ref grade-1,2025-02-04,2500.0,3400.0,2800.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Ref grade-1,2025-02-04,1800.0,3000.0,2400.0
+Karnataka,Kolar,Chintamani,Onion,Local,Ref grade-1,2025-02-04,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,Ref grade-1,2025-02-05,3200.0,3900.0,3600.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Ref grade-1,2025-02-06,2000.0,3000.0,2500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Ref grade-1,2025-02-06,2000.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-07,2000.0,4000.0,3000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-02-07,2000.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-08,2000.0,3600.0,2700.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-02-08,2000.0,3000.0,2500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-02-09,1800.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-10,2000.0,3800.0,2800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-02-10,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-02-11,2000.0,2500.0,2300.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-02-11,2500.0,3000.0,2800.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-02-11,3000.0,3600.0,3200.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-02-11,3000.0,3500.0,3200.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-11,2000.0,5000.0,3500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-02-11,2000.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-12,2000.0,5000.0,4000.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-02-13,1500.0,2000.0,1800.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-02-13,2000.0,2800.0,2400.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-02-13,2800.0,3700.0,3200.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-02-13,3000.0,3800.0,3300.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-13,2000.0,5000.0,3500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-02-13,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-02-14,1500.0,2000.0,1800.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-02-14,2000.0,2800.0,2400.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-02-14,2800.0,3700.0,3200.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-02-14,3000.0,3800.0,3300.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-14,2200.0,3800.0,2800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-02-14,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-02-15,1500.0,2000.0,1800.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-02-15,2000.0,2800.0,2400.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-02-15,2800.0,3700.0,3200.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-02-15,3000.0,3800.0,3300.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-15,2500.0,4500.0,3500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-02-15,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-02-15,3000.0,4000.0,3600.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-02-17,1500.0,2000.0,1800.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-02-17,2000.0,2800.0,2400.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-02-17,2800.0,3700.0,3200.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-02-17,3000.0,3800.0,3300.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-17,3000.0,5000.0,3500.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-02-18,1500.0,2000.0,1800.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-02-18,2000.0,2800.0,2400.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-02-18,2800.0,3700.0,3200.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-02-18,3000.0,3800.0,3300.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-18,3000.0,5000.0,3500.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-02-19,1500.0,2000.0,1800.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-02-19,2000.0,2800.0,2400.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-02-19,2800.0,3700.0,3200.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-02-19,3000.0,3800.0,3300.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-19,3000.0,5000.0,3500.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-02-19,3000.0,4000.0,3600.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-02-20,1500.0,2000.0,1800.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-02-20,2000.0,2800.0,2400.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-02-20,2800.0,3400.0,3000.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-02-20,3000.0,3400.0,3200.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-20,3000.0,5000.0,3500.0
+Karnataka,Bangalore,Bangalore,Onion,Bangalore-Samall,FAQ,2025-02-21,1500.0,2000.0,1800.0
+Karnataka,Bangalore,Bangalore,Onion,Local,FAQ,2025-02-21,2000.0,2800.0,2400.0
+Karnataka,Bangalore,Bangalore,Onion,Onion,FAQ,2025-02-21,2800.0,3400.0,3000.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,FAQ,2025-02-21,3000.0,3400.0,3200.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-21,3000.0,5000.0,3500.0
+Karnataka,Kolar,Bangarpet,Onion,Local,FAQ,2025-02-22,3000.0,5000.0,3500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-24,3000.0,5000.0,3500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-25,3000.0,5000.0,3500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-02-25,2000.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-26,3000.0,4000.0,3500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-27,3000.0,4000.0,3500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-02-27,2000.0,2500.0,2200.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-02-28,3000.0,4000.0,3500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-02-28,2000.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-03-01,3000.0,5000.0,3500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,FAQ,2025-03-03,3000.0,4000.0,3500.0
+Karnataka,Kolar,Chintamani,Onion,Local,Ref grade-2,2025-03-03,2000.0,3000.0,2500.0
+Karnataka,Kolar,Chintamani,Onion,Local,Ref grade-2,2025-03-04,2000.0,3000.0,2500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-03-13,1800.0,2500.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Local,FAQ,2025-03-14,1500.0,2500.0,2000.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-03-15,2400.0,3800.0,3000.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-03-19,2400.0,3600.0,3200.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-03-25,1800.0,2200.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-03-27,1500.0,2200.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-03-28,1500.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-03-28,1600.0,2800.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-04-04,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-04-05,1500.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-04-05,1600.0,2500.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-04-06,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-04-07,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-04-08,1500.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-04-10,1500.0,2000.0,1700.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-04-14,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-04-15,1400.0,2000.0,1600.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-04-16,1600.0,2400.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-04-18,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-04-20,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-04-21,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Local,FAQ,2025-04-22,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-04-24,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Local,FAQ,2025-04-25,1400.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-04-25,1500.0,2200.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-04-26,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-04-27,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-04-28,1200.0,2000.0,1500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-05-02,1200.0,2000.0,1500.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-05-03,1600.0,2200.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-05-07,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-05-08,1300.0,2000.0,1500.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-05-09,1400.0,2200.0,1800.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-05-14,1600.0,2200.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-05-16,1200.0,2000.0,1500.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-05-17,1500.0,2200.0,2000.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-05-21,1500.0,2200.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-05-22,1200.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Local,FAQ,2025-05-23,1200.0,2000.0,1600.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-05-23,1600.0,2400.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-05-24,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-05-25,1200.0,2000.0,1500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-05-26,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-05-27,1300.0,2000.0,1600.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-05-27,1500.0,2400.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-03,1400.0,2000.0,1600.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-06-04,2000.0,2800.0,2400.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-05,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-06,1400.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-06-06,2000.0,2800.0,2400.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-07,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-08,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-09,1400.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-06-11,1800.0,2800.0,2400.0
+Karnataka,Kolar,Chintamani,Onion,Local,FAQ,2025-06-12,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Local,FAQ,2025-06-13,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-14,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-15,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-16,1300.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-17,1400.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-06-18,2000.0,2800.0,2400.0
+Karnataka,Kolar,Chintamani,Onion,Local,FAQ,2025-06-19,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-20,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-21,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-22,1400.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,FAQ,2025-06-22,1600.0,2800.0,2400.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-23,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-24,1400.0,2500.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-26,1400.0,1600.0,1500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-27,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-28,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-29,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,FAQ,2025-06-30,1400.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,Local,2025-07-02,2000.0,2500.0,2300.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-03,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-04,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-05,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-08,1400.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,Local,2025-07-09,2300.0,2500.0,2400.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-10,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-11,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Local,Local,2025-07-12,1400.0,2000.0,1500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-13,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-14,1400.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,Local,2025-07-16,1500.0,2400.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-17,1300.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-18,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-19,1400.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,Local,2025-07-19,1500.0,2400.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-20,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-21,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-22,1400.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,Local,2025-07-23,1800.0,2500.0,2300.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-24,1200.0,2500.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-25,1400.0,1600.0,1500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-26,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-27,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-28,1200.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-29,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-07-30,1400.0,1600.0,1500.0
+Karnataka,Kolar,Chintamani,Onion,Local,Local,2025-07-31,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-01,1500.0,3000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,Local,2025-08-02,1600.0,2400.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-05,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-07,1400.0,1800.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-08,1000.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-09,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-10,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-11,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-12,1400.0,2000.0,1600.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,Local,2025-08-13,1600.0,2400.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-15,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Local,Local,2025-08-16,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-17,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-18,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-19,1400.0,3000.0,2000.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,Local,2025-08-20,1600.0,2400.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-21,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-23,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-24,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-25,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-28,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-29,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-30,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-08-31,1300.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-09-01,1400.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,Local,2025-09-03,1800.0,2500.0,2200.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-09-05,1400.0,1800.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-09-06,1400.0,1800.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-09-07,1400.0,1800.0,1600.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-09-11,2400.0,3000.0,2600.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-09-12,1500.0,3000.0,2000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-09-13,1400.0,1800.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-09-14,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-09-15,1400.0,2000.0,1800.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-09-16,2500.0,3500.0,3000.0
+Karnataka,Kolar,Bangarpet,Onion,Local,Local,2025-09-17,800.0,1500.0,1000.0
+Karnataka,Kolar,Bangarpet,Onion,Local,Local,2025-09-18,800.0,1500.0,1000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-09-18,1400.0,1800.0,1600.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-09-19,800.0,1500.0,1000.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-09-21,1400.0,1800.0,1600.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-09-22,1400.0,2000.0,1600.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-09-23,1500.0,2000.0,1800.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-09-24,1000.0,1900.0,1500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-09-25,1000.0,2000.0,1500.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-09-25,1400.0,2000.0,1600.0
+Karnataka,Kolar,Bangarpet,Onion,Local,Local,2025-09-27,1100.0,1500.0,1200.0
+Karnataka,Kolar,Bangarpet,Onion,Local,Local,2025-09-29,1600.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-10-02,1300.0,1800.0,1500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-10-03,1000.0,2000.0,1500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-10-07,800.0,2000.0,1500.0
+Karnataka,Kolar,Bangarpet,Onion,Local,Local,2025-10-08,1200.0,1800.0,1500.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,Local,2025-10-08,1600.0,2400.0,2000.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-10-09,1000.0,1500.0,1300.0
+Karnataka,Kolar,Chintamani,Onion,Onion,Local,2025-10-10,1200.0,1600.0,1400.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-10-11,900.0,1500.0,1000.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-10-13,1000.0,2000.0,1500.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-10-16,1000.0,1500.0,1300.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-10-18,1000.0,1500.0,1000.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,Local,2025-10-29,700.0,2000.0,800.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-10-29,1000.0,1900.0,1700.0
+Karnataka,Bangalore,Ramanagara,Onion,Onion,Local,2025-10-29,2400.0,2600.0,2500.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,Local,2025-10-30,700.0,2000.0,800.0
+Karnataka,Bangalore,Bangalore,Onion,Puna,Local,2025-10-31,800.0,2000.0,900.0
+Karnataka,Kolar,Bangarpet,Onion,Onion,Local,2025-11-04,500.0,1300.0,1000.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Bangalore-Samall,Small,2025-12-02,200.0,1000.0,500.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Puna,Local,2025-12-04,500.0,2400.0,1200.0
+Karnataka,Kolar,Bangarpet APMC,Onion,Onion,Local,2025-12-05,1500.0,2300.0,2000.0
+Karnataka,Kolar,Bangarpet APMC,Onion,Onion,Local,2025-12-06,1000.0,2300.0,2000.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Local,Medium,2025-12-08,800.0,1400.0,1000.0
+Karnataka,Kolar,Bangarpet APMC,Onion,Onion,Local,2025-12-08,1500.0,2300.0,2000.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Onion,Large,2025-12-10,1400.0,2600.0,1700.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Bangalore-Samall,Small,2025-12-11,400.0,800.0,500.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Local,Medium,2025-12-12,800.0,1400.0,1000.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Onion,Local,2025-12-12,1400.0,2600.0,1700.0
+Karnataka,Kolar,Bangarpet APMC,Onion,Onion,Local,2025-12-12,1300.0,2000.0,1700.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Bangalore-Samall,Small,2025-12-15,500.0,1000.0,700.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Onion,Large,2025-12-15,2000.0,3500.0,2200.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Puna,Local,2025-12-15,2000.0,3400.0,2500.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Bangalore-Samall,Small,2025-12-17,500.0,1000.0,700.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Puna,Local,2025-12-17,2000.0,3400.0,2000.0
+Karnataka,Kolar,Bangarpet APMC,Onion,Onion,Local,2025-12-17,1000.0,2300.0,2000.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Bangalore-Samall,Small,2025-12-18,200.0,1000.0,500.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Onion,Large,2025-12-18,1400.0,2800.0,1600.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Puna,Local,2025-12-18,1000.0,3000.0,1500.0
+Karnataka,Kolar,Bangarpet APMC,Onion,Onion,Local,2025-12-18,1700.0,2300.0,2000.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Local,Medium,2025-12-19,1000.0,1400.0,1100.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Bangalore-Samall,Small,2025-12-20,200.0,1000.0,500.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Local,Medium,2025-12-20,1000.0,1400.0,1100.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Onion,Large,2025-12-23,1400.0,2800.0,1600.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Puna,Local,2025-12-23,1000.0,3000.0,1500.0
+Karnataka,Kolar,Bangarpet APMC,Onion,Onion,Local,2025-12-23,1500.0,2500.0,2000.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Onion,Large,2025-12-24,1400.0,2800.0,1600.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Local,Medium,2025-12-26,1000.0,1800.0,1200.0
+Karnataka,Kolar,Bangarpet APMC,Onion,Onion,Local,2025-12-26,1000.0,2000.0,1500.0
+Karnataka,Bangalore,Bangalore APMC,Onion,Puna,Large,2025-12-29,1000.0,2500.0,1200.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-01,2400.0,3000.0,2700.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-01,3000.0,3600.0,3300.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-01,2500.0,3000.0,2800.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-02,2400.0,3000.0,2700.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-02,3000.0,3600.0,3300.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-01-02,2000.0,3500.0,3000.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-03,2400.0,3000.0,2700.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-03,3000.0,3600.0,3300.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-03,2500.0,3000.0,2700.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-01-03,2000.0,3500.0,2500.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-04,2400.0,3000.0,2700.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-04,3000.0,3600.0,3300.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-04,2500.0,3000.0,2700.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-01-05,2200.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-06,2400.0,3200.0,2800.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-06,3000.0,3600.0,3200.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-06,2500.0,3000.0,2800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-01-06,1800.0,2500.0,2000.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-07,2400.0,3200.0,2800.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-07,3000.0,3600.0,3200.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-07,2500.0,3000.0,2500.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-01-07,1800.0,3000.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-08,1500.0,3000.0,2300.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-09,1600.0,2800.0,2200.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-09,1600.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-09,1500.0,3000.0,2800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-01-09,1800.0,2500.0,2000.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-10,1600.0,2800.0,2200.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-10,1600.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-10,1500.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-11,1500.0,2500.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-13,1500.0,2500.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-14,1500.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-15,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-15,2400.0,3200.0,2800.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-15,1500.0,3000.0,2500.0
+Karnataka,Bangalore,Ramanagara,Potato,Potato,FAQ,2025-01-15,3500.0,4000.0,3800.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-16,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-16,2400.0,3200.0,2800.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-17,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-17,2400.0,3200.0,2800.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-17,1500.0,3000.0,2300.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-18,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-18,2400.0,3200.0,2800.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-18,1500.0,2500.0,2000.0
+Karnataka,Bangalore,Ramanagara,Potato,Potato,FAQ,2025-01-18,2800.0,3500.0,3200.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-20,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-20,2400.0,3200.0,2800.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-20,1500.0,2000.0,1700.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-21,2400.0,3000.0,2700.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-21,1800.0,2200.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-21,1500.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-22,2400.0,3000.0,2700.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-22,1800.0,2200.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Jalander,FAQ,2025-01-22,1400.0,2000.0,1800.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-22,1500.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-23,2000.0,2400.0,2200.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-23,1800.0,2400.0,2100.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-01-23,1800.0,2500.0,2000.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-24,2000.0,2400.0,2200.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-24,1800.0,2400.0,2100.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-24,1500.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-25,1000.0,2500.0,2300.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-27,2000.0,2400.0,2200.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-27,1800.0,2400.0,2100.0
+Karnataka,Kolar,Bangarpet,Potato,Jalander,FAQ,2025-01-27,1400.0,1800.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-01-27,1800.0,2500.0,2000.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-28,2000.0,2400.0,2200.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-28,1800.0,2400.0,2100.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-28,2500.0,3000.0,2700.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-01-28,1800.0,2500.0,2000.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-29,2000.0,2400.0,2200.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-29,1800.0,2400.0,2100.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-29,1000.0,2600.0,2000.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-01-30,1600.0,2200.0,1900.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-01-30,1600.0,2000.0,1800.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-01-30,2500.0,3000.0,2600.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-01-30,1800.0,2400.0,2000.0
+Karnataka,Bangalore,Bangalore,Potato,Local,Ref grade-1,2025-01-31,1600.0,2200.0,1900.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,Ref grade-1,2025-01-31,1600.0,2000.0,1800.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Ref grade-1,2025-01-31,1500.0,3000.0,2500.0
+Karnataka,Kolar,Chintamani,Potato,Local,Ref grade-1,2025-01-31,1800.0,2500.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Ref grade-1,2025-02-01,1500.0,2500.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Ref grade-1,2025-02-01,1800.0,2500.0,2000.0
+Karnataka,Kolar,Chintamani,Potato,Local,Ref grade-1,2025-02-02,1800.0,2500.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Ref grade-1,2025-02-03,1600.0,3000.0,2400.0
+Karnataka,Kolar,Chintamani,Potato,Local,Ref grade-1,2025-02-03,1800.0,2500.0,2000.0
+Karnataka,Bangalore,Bangalore,Potato,Local,Ref grade-1,2025-02-04,1600.0,2200.0,1900.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,Ref grade-1,2025-02-04,1600.0,2000.0,1800.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Ref grade-1,2025-02-04,1500.0,2500.0,2000.0
+Karnataka,Kolar,Chintamani,Potato,Local,Ref grade-1,2025-02-04,1800.0,2500.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Ref grade-1,2025-02-06,1500.0,3000.0,2500.0
+Karnataka,Kolar,Chintamani,Potato,Local,Ref grade-1,2025-02-06,1800.0,2200.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-07,1200.0,2500.0,2000.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-02-07,1800.0,2500.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-08,1600.0,3000.0,2400.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-02-08,1800.0,2500.0,2000.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-02-09,1800.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-10,1600.0,3000.0,2200.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-02-10,1800.0,2200.0,2000.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-02-11,1600.0,2000.0,1800.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-02-11,1900.0,2200.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-11,1500.0,3000.0,1700.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-02-11,1800.0,2500.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-12,1200.0,3000.0,2000.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-02-13,1400.0,1800.0,1600.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-02-13,1800.0,2100.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-13,1200.0,3000.0,1500.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-02-13,1500.0,2500.0,2000.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-02-14,1400.0,1800.0,1600.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-02-14,1800.0,2100.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-14,800.0,1600.0,1300.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-02-14,1000.0,1200.0,1100.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-02-15,1400.0,1800.0,1600.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-02-15,1800.0,2100.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-15,1000.0,2000.0,1500.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-02-15,1800.0,2200.0,2000.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-02-17,1400.0,1800.0,1600.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-02-17,1800.0,2100.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-17,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-02-18,1400.0,1600.0,1500.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-02-18,1400.0,1800.0,1700.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-18,1000.0,2000.0,1500.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-02-19,1400.0,1600.0,1500.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-02-19,1400.0,1800.0,1700.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-19,1000.0,2500.0,2000.0
+Karnataka,Bangalore,Ramanagara,Potato,Potato,FAQ,2025-02-19,2800.0,3200.0,3000.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-02-20,1400.0,1600.0,1500.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-02-20,1400.0,1800.0,1700.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-20,1500.0,2500.0,2000.0
+Karnataka,Bangalore,Bangalore,Potato,Local,FAQ,2025-02-21,1400.0,1600.0,1500.0
+Karnataka,Bangalore,Bangalore,Potato,Potato,FAQ,2025-02-21,1400.0,1800.0,1700.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-21,1500.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-22,150.0,2500.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-24,1500.0,2500.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-25,1500.0,2500.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-02-25,1500.0,2000.0,1800.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-26,1000.0,1800.0,1400.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-27,1500.0,2500.0,2000.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-02-27,1500.0,2000.0,1800.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-02-28,1500.0,2500.0,2000.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-02-28,1500.0,2000.0,1800.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-03-01,1500.0,3000.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,FAQ,2025-03-03,1500.0,2500.0,2000.0
+Karnataka,Kolar,Chintamani,Potato,Local,Ref grade-2,2025-03-04,1600.0,2200.0,2000.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-03-13,1800.0,2500.0,2000.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-03-14,1500.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Potato,Potato,FAQ,2025-03-15,2400.0,3000.0,2800.0
+Karnataka,Bangalore,Ramanagara,Potato,Potato,FAQ,2025-03-19,2400.0,3200.0,2800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-03-25,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-03-27,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-03-28,1300.0,1800.0,1500.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-04,1300.0,1800.0,1500.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-05,1200.0,1500.0,1300.0
+Karnataka,Bangalore,Ramanagara,Potato,Potato,FAQ,2025-04-05,2000.0,2800.0,2400.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-06,1300.0,1800.0,1500.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-07,1200.0,1500.0,1300.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-08,1300.0,1800.0,1500.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-10,1300.0,1500.0,1400.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-14,1200.0,1800.0,1500.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-15,1300.0,1800.0,1500.0
+Karnataka,Bangalore,Ramanagara,Potato,Potato,FAQ,2025-04-16,2000.0,2600.0,2400.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-18,1300.0,2000.0,1700.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-20,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-21,1200.0,2000.0,1500.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-22,1300.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-24,1400.0,2000.0,1500.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-25,1300.0,2200.0,2000.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-26,1300.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-27,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-04-28,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-05-02,1600.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-05-07,1400.0,2000.0,1700.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-05-08,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-05-16,1400.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Potato,Potato,FAQ,2025-05-17,2400.0,3000.0,2800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-05-22,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-05-24,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-05-25,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-05-26,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-05-27,1400.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Potato,Potato,FAQ,2025-05-27,2300.0,2800.0,2500.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-03,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-05,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-06,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-07,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-08,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-09,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-10,1300.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-12,1300.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-13,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-14,1300.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-15,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-16,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-17,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-19,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-20,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-21,1300.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-22,1400.0,2000.0,1700.0
+Karnataka,Bangalore,Ramanagara,Potato,Potato,FAQ,2025-06-22,2400.0,3200.0,3000.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-23,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-24,1500.0,2500.0,1600.0
+Karnataka,Bangalore,Ramanagara,Potato,Potato,FAQ,2025-06-25,2400.0,2800.0,2600.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-26,1400.0,1700.0,1500.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-27,1300.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-28,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-29,1300.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,FAQ,2025-06-30,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-03,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-04,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-05,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-08,1600.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-11,1500.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-12,1500.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-14,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-17,1200.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-18,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-19,1300.0,2000.0,1700.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-20,1300.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-21,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-22,1300.0,2000.0,1600.0
+Karnataka,Bangalore,Ramanagara,Potato,Potato,Local,2025-07-23,2400.0,3000.0,2800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-24,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-25,1300.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-26,1200.0,2000.0,1300.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-27,1200.0,2000.0,1500.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-28,1300.0,2000.0,1400.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-29,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-30,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-07-31,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-01,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-05,1500.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-07,1300.0,1800.0,1500.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-08,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-09,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-10,1200.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-11,1300.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-12,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-15,1300.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-16,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-17,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-18,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-19,1300.0,2000.0,1600.0
+Karnataka,Bangalore,Ramanagara,Potato,Potato,Local,2025-08-20,2400.0,2800.0,2600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-21,1200.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-23,1200.0,1800.0,1500.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-24,1200.0,1800.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-25,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-28,1300.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-29,1200.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-08-30,1300.0,1800.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-09-01,1300.0,1800.0,1600.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-09-08,1300.0,2000.0,1600.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-09-11,1800.0,2500.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-09-12,4000.0,6000.0,5000.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-09-12,1300.0,2000.0,1600.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-09-13,2000.0,2700.0,2500.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-09-13,1300.0,1800.0,1500.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-09-14,1300.0,1800.0,1500.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-09-15,1700.0,3200.0,2000.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-09-15,1300.0,1800.0,1600.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-09-16,2000.0,3000.0,2500.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-09-16,1200.0,1600.0,1400.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-09-17,1500.0,2000.0,1500.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-09-18,1200.0,2000.0,1500.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-09-18,1200.0,1600.0,1400.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-09-19,1200.0,2000.0,1500.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-09-20,900.0,1300.0,1000.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-09-20,1200.0,1600.0,1400.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-09-22,1200.0,1800.0,1400.0
+Karnataka,Kolar,Bangarpet,Potato,Jalander,Local,2025-09-23,2000.0,2500.0,2200.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-09-24,1900.0,2200.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-09-25,1000.0,2000.0,1900.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-09-25,1200.0,1800.0,1600.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-09-26,1400.0,2500.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-09-27,1800.0,2000.0,1900.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-09-29,1500.0,2400.0,1800.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-10-02,1300.0,2000.0,1500.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-10-03,1000.0,1900.0,1500.0
+Karnataka,Bangalore,Ramanagara,Potato,Potato,Local,2025-10-08,2000.0,2600.0,2400.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-10-09,1000.0,2000.0,1500.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-10-10,1000.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Potato,Local,Local,2025-10-10,1300.0,1500.0,1400.0
+Karnataka,Kolar,Bangarpet,Potato,Jalander,Local,2025-10-11,1800.0,2200.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-10-11,1000.0,2000.0,1500.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-10-13,1700.0,2300.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-10-16,1500.0,2000.0,1900.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-10-18,1000.0,2000.0,1700.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-10-30,1700.0,2500.0,2000.0
+Karnataka,Kolar,Bangarpet,Potato,Local,Local,2025-11-04,1300.0,2200.0,2000.0
+Karnataka,Kolar,Bangarpet APMC,Potato,Local,Local,2025-12-03,2200.0,2700.0,2500.0
+Karnataka,Kolar,Bangarpet APMC,Potato,Local,Local,2025-12-05,2000.0,2700.0,2500.0
+Karnataka,Bangalore,Bangalore APMC,Potato,Local,Medium,2025-12-08,2000.0,2600.0,2100.0
+Karnataka,Bangalore,Bangalore APMC,Potato,Potato,Medium,2025-12-09,800.0,2400.0,2000.0
+Karnataka,Bangalore,Bangalore APMC,Potato,Local,Medium,2025-12-11,2000.0,2600.0,2100.0
+Karnataka,Bangalore,Bangalore APMC,Potato,Local,Medium,2025-12-12,2000.0,2600.0,2100.0
+Karnataka,Kolar,Bangarpet APMC,Potato,Local,Local,2025-12-15,2000.0,2500.0,2300.0
+Karnataka,Kolar,Bangarpet APMC,Potato,Local,Local,2025-12-16,2000.0,2500.0,2300.0
+Karnataka,Bangalore,Bangalore APMC,Potato,Local,Medium,2025-12-17,1600.0,2400.0,2000.0
+Karnataka,Bangalore,Bangalore APMC,Potato,Potato,Medium,2025-12-17,1000.0,2600.0,2000.0
+Karnataka,Kolar,Bangarpet APMC,Potato,Local,Local,2025-12-17,2000.0,2700.0,2500.0
+Karnataka,Bangalore,Bangalore APMC,Potato,Potato,Medium,2025-12-18,1000.0,2600.0,2000.0
+Karnataka,Kolar,Bangarpet APMC,Potato,Local,Local,2025-12-18,2000.0,2500.0,2300.0
+Karnataka,Bangalore,Bangalore APMC,Potato,Local,Medium,2025-12-19,2000.0,2400.0,2100.0
+Karnataka,Bangalore,Bangalore APMC,Potato,Potato,Medium,2025-12-19,1000.0,2600.0,2000.0
+Karnataka,Kolar,Bangarpet APMC,Potato,Local,Local,2025-12-19,2000.0,2500.0,2300.0
+Karnataka,Bangalore,Bangalore APMC,Potato,Local,Medium,2025-12-20,2000.0,2400.0,2100.0
+Karnataka,Bangalore,Bangalore APMC,Potato,Potato,Medium,2025-12-20,1000.0,2600.0,2000.0
+Karnataka,Kolar,Bangarpet APMC,Potato,Local,Local,2025-12-20,1500.0,2300.0,2000.0
+Karnataka,Bangalore,Bangalore APMC,Potato,Local,Medium,2025-12-22,2000.0,2400.0,2100.0
+Karnataka,Bangalore,Bangalore APMC,Potato,Potato,Medium,2025-12-23,1000.0,2600.0,2000.0
+Karnataka,Kolar,Bangarpet APMC,Potato,Local,Local,2025-12-23,1500.0,2500.0,2300.0
+Karnataka,Kolar,Bangarpet APMC,Potato,Local,Local,2025-12-24,1000.0,2500.0,2000.0
+Karnataka,Kolar,Bangarpet APMC,Potato,Local,Local,2025-12-29,1000.0,2300.0,2000.0
+Karnataka,Bangalore,Bangalore APMC,Potato,Potato,Medium,2025-12-31,800.0,2200.0,1800.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-01,3000.0,4000.0,3500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-01,1200.0,1800.0,1400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-01-01,230.0,1000.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-01,1000.0,1500.0,1300.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-02,1200.0,1800.0,1400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-01-02,260.0,1000.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-02,800.0,1600.0,1200.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-03,3000.0,4000.0,3500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-03,1000.0,1500.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-03,1000.0,1400.0,1200.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-04,3000.0,4000.0,3500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-04,1200.0,1800.0,1500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-01-04,230.0,1000.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-04,800.0,1300.0,1000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-01-05,230.0,1000.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-05,800.0,1300.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-06,300.0,900.0,500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-06,1300.0,1900.0,1600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-01-06,260.0,1000.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-06,800.0,1300.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-07,300.0,800.0,500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-07,1300.0,1900.0,1600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-01-07,230.0,860.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-07,800.0,1250.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-08,300.0,800.0,600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-08,1000.0,1500.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-01-08,260.0,1060.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-08,1000.0,1600.0,1300.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-09,300.0,700.0,500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-09,1000.0,1500.0,1300.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-01-09,230.0,1000.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-09,1000.0,1600.0,1400.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-10,300.0,600.0,400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-10,1000.0,1500.0,1300.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-10,1000.0,1600.0,1400.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-11,300.0,600.0,450.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-11,1000.0,1400.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-12,1000.0,1700.0,1500.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-13,300.0,700.0,600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-13,900.0,1400.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-13,800.0,1400.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-14,300.0,600.0,450.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-14,1000.0,1600.0,1300.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-15,300.0,700.0,400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-15,1000.0,1200.0,1100.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-15,1000.0,1500.0,1200.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-16,1000.0,1200.0,1100.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-16,1000.0,1700.0,1400.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-17,300.0,1200.0,800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-17,1200.0,1400.0,1300.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-17,800.0,1300.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-18,300.0,800.0,600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-18,1200.0,1400.0,1300.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-18,600.0,1200.0,800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-19,800.0,1300.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-20,300.0,600.0,450.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-20,1000.0,1200.0,1100.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-20,1200.0,1700.0,1500.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-21,300.0,800.0,400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-21,1000.0,1200.0,1100.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-21,1000.0,1500.0,1300.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-22,300.0,800.0,400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-22,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-01-22,330.0,1330.0,800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-22,1000.0,1400.0,1200.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-23,300.0,900.0,400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-23,1200.0,1400.0,1300.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-23,800.0,1500.0,1200.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-24,700.0,1000.0,800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-24,1000.0,1200.0,1100.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-24,1000.0,1500.0,1300.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-25,300.0,500.0,400.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-25,1200.0,1800.0,1500.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-27,300.0,600.0,450.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-27,1000.0,1500.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-27,1000.0,1500.0,1250.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-28,200.0,400.0,350.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-28,1000.0,1500.0,1200.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-01-28,300.0,1460.0,800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-28,1000.0,1600.0,1300.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-29,1000.0,1500.0,1200.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-01-29,260.0,1330.0,730.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-29,1000.0,1500.0,1300.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-01-30,200.0,300.0,250.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-01-30,1200.0,1400.0,1300.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-01-30,260.0,1330.0,800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-01-30,1000.0,1600.0,1400.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Ref grade-1,2025-01-31,200.0,500.0,300.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Ref grade-1,2025-01-31,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Ref grade-1,2025-01-31,330.0,1460.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Ref grade-1,2025-01-31,1500.0,2000.0,1800.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Ref grade-1,2025-02-01,200.0,360.0,285.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Ref grade-1,2025-02-01,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Ref grade-1,2025-02-01,330.0,1660.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Ref grade-1,2025-02-01,1400.0,1800.0,1600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Ref grade-1,2025-02-02,330.0,1400.0,860.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Ref grade-1,2025-02-02,1000.0,1800.0,1400.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Ref grade-1,2025-02-03,280.0,350.0,310.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Ref grade-1,2025-02-03,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Ref grade-1,2025-02-03,330.0,1600.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Ref grade-1,2025-02-03,1000.0,1700.0,1500.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Ref grade-1,2025-02-04,280.0,350.0,320.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Ref grade-1,2025-02-04,1200.0,1600.0,1400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Ref grade-1,2025-02-04,330.0,1460.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Ref grade-1,2025-02-04,1000.0,1800.0,1400.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Ref grade-1,2025-02-05,300.0,1450.0,600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Ref grade-1,2025-02-05,1200.0,1600.0,1400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Ref grade-1,2025-02-05,330.0,1660.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Ref grade-1,2025-02-05,1000.0,1800.0,1400.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Ref grade-1,2025-02-06,250.0,300.0,280.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-06,1200.0,1600.0,1400.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Ref grade-1,2025-02-06,1200.0,1800.0,1500.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-07,250.0,600.0,350.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-07,1200.0,1600.0,1400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-02-07,330.0,1660.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-07,1200.0,1800.0,1500.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-08,450.0,1200.0,900.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-02-08,330.0,1800.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-08,1000.0,1750.0,1500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-02-09,330.0,1660.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-10,400.0,1250.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-10,1600.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-02-10,330.0,1800.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-10,1200.0,1800.0,1600.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-11,350.0,1200.0,900.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-11,1500.0,1900.0,1800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-11,1200.0,1800.0,1600.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-12,300.0,1200.0,670.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-12,1600.0,2000.0,1900.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-02-12,330.0,1000.0,660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-12,1000.0,1800.0,1400.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-13,300.0,600.0,500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-13,1500.0,1900.0,1800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-02-13,260.0,1000.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-13,1000.0,1500.0,1250.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-14,600.0,1450.0,900.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-14,1600.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-02-14,230.0,1000.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-14,1000.0,1500.0,1200.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-15,600.0,1400.0,900.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-15,1600.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-02-15,330.0,1330.0,660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-15,1000.0,1400.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-16,1300.0,1800.0,1500.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-17,300.0,900.0,600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-17,1500.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-17,1000.0,1600.0,1400.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-18,400.0,1300.0,850.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-18,1600.0,2100.0,1900.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-18,800.0,1250.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-19,400.0,1200.0,750.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-19,1600.0,2100.0,1900.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-19,1000.0,1500.0,1300.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-20,600.0,1650.0,800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-20,1200.0,1500.0,1300.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-20,800.0,1300.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-21,600.0,1600.0,800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-21,1200.0,1500.0,1300.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-21,800.0,1300.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-22,300.0,1300.0,450.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-22,800.0,1300.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-24,300.0,1300.0,450.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-24,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-02-24,260.0,1060.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-24,800.0,1250.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-25,300.0,1650.0,450.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-25,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-02-25,260.0,1000.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-25,800.0,1200.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-26,350.0,900.0,400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-02-26,300.0,1000.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-26,800.0,1200.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-27,300.0,1000.0,600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-27,900.0,1100.0,1000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-02-27,300.0,930.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-27,600.0,800.0,700.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-02-28,300.0,900.0,450.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-02-28,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-02-28,230.0,860.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-02-28,600.0,1000.0,800.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-03-01,300.0,1200.0,450.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Ref grade-2,2025-03-01,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-03-01,230.0,860.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-01,600.0,1000.0,800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-02,600.0,1000.0,800.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,FAQ,2025-03-03,300.0,1200.0,600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Ref grade-2,2025-03-03,800.0,1000.0,900.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Ref grade-2,2025-03-03,230.0,860.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-03,500.0,1000.0,800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Ref grade-2,2025-03-04,800.0,1000.0,900.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Ref grade-2,2025-03-04,230.0,800.0,530.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Ref grade-2,2025-03-05,900.0,1200.0,1100.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-10,1000.0,1200.0,1100.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-11,1000.0,1200.0,1100.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-11,600.0,1000.0,800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-12,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-03-12,200.0,600.0,460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-12,400.0,700.0,500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-13,1100.0,1300.0,1200.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-03-13,200.0,600.0,460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-13,400.0,600.0,500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-14,1200.0,1400.0,1300.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-03-14,200.0,600.0,460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-14,400.0,600.0,500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-15,1200.0,1400.0,1300.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-15,400.0,600.0,500.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-16,400.0,600.0,500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-17,1300.0,1500.0,1400.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-17,600.0,1000.0,800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-18,1100.0,1300.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-18,600.0,1000.0,800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-19,1200.0,1400.0,1300.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-19,600.0,1000.0,800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-20,1200.0,1400.0,1300.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-20,500.0,1000.0,800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-21,1000.0,1200.0,1100.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-21,400.0,800.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-22,400.0,600.0,500.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-23,400.0,600.0,500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-24,1000.0,1400.0,1200.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-03-24,200.0,600.0,460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-24,500.0,800.0,600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-25,1000.0,1400.0,1200.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-03-25,200.0,630.0,460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-25,500.0,800.0,650.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-26,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-03-26,200.0,660.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-26,500.0,800.0,600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-27,1100.0,1300.0,1200.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-03-27,200.0,660.0,460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-27,500.0,800.0,600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-28,1200.0,1300.0,1250.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-03-28,200.0,660.0,460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-28,400.0,700.0,500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-03-29,1100.0,1300.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-29,400.0,600.0,500.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-03-31,500.0,800.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-03,400.0,600.0,500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-04,1200.0,1400.0,1300.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-04,230.0,800.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-04,400.0,600.0,500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-05,1200.0,1400.0,1300.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-05,200.0,860.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-05,500.0,800.0,600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-06,260.0,1000.0,660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-06,500.0,800.0,600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-07,1300.0,1500.0,1400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-07,230.0,860.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-07,2000.0,2900.0,2400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-08,1200.0,1400.0,1300.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-08,230.0,1000.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-08,600.0,1000.0,800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-09,1000.0,1200.0,1100.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-09,600.0,1000.0,800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-10,600.0,1000.0,800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-11,1000.0,1200.0,1100.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-11,500.0,1000.0,800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-12,500.0,1000.0,800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-13,800.0,1300.0,1000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-14,200.0,800.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-14,1000.0,1400.0,1200.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-15,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-15,200.0,660.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-15,1000.0,1400.0,1200.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-16,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-16,200.0,1330.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-16,800.0,1200.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-17,800.0,1000.0,900.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-17,600.0,1000.0,800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-18,200.0,800.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-18,800.0,1300.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-19,800.0,1000.0,900.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-19,230.0,930.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-19,1000.0,1600.0,1300.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-20,1000.0,1600.0,1400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-21,900.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-21,230.0,1000.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-21,1000.0,1500.0,1300.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-22,900.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-22,200.0,860.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-22,1000.0,1600.0,1400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-23,900.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-23,200.0,930.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-23,800.0,1500.0,1200.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-24,900.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-24,200.0,730.0,460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-24,800.0,1400.0,1200.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-25,900.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-25,200.0,730.0,460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-25,800.0,1200.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-26,800.0,1300.0,1100.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-28,800.0,1000.0,900.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-04-28,200.0,930.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-28,800.0,1300.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-04-29,800.0,1000.0,900.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-29,800.0,1300.0,1100.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-04-30,800.0,1300.0,1000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-01,200.0,860.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-01,800.0,1300.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-02,900.0,1100.0,1000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-02,200.0,660.0,500.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-02,1000.0,1300.0,1100.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-03,900.0,1100.0,1000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-03,200.0,660.0,460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-03,1000.0,1250.0,1100.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-04,800.0,1300.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-05,800.0,1250.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-06,900.0,1400.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-07,200.0,660.0,460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-07,1000.0,1500.0,1200.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-08,200.0,730.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-08,1000.0,1400.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-09,800.0,1200.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-10,800.0,1200.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-11,800.0,1250.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-12,1100.0,1300.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-12,1000.0,1600.0,1400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-13,1100.0,1300.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-13,1200.0,1600.0,1400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-14,1100.0,1300.0,1200.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-14,200.0,800.0,530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-14,1000.0,1600.0,1400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-15,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-15,200.0,930.0,560.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-15,1000.0,1300.0,1150.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-16,1200.0,1400.0,1300.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-16,200.0,800.0,460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-16,800.0,1300.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-17,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-17,230.0,860.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-17,800.0,1300.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-18,1000.0,1600.0,1400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-19,1400.0,1600.0,1500.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-19,1000.0,1600.0,1400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-20,1400.0,1600.0,1500.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-20,1000.0,1600.0,1400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-21,1500.0,1700.0,1600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-21,1000.0,1600.0,1300.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-22,1600.0,1800.0,1700.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-22,200.0,930.0,660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-22,1000.0,1600.0,1400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-23,1600.0,1800.0,1700.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-23,200.0,1000.0,660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-23,1000.0,1500.0,1300.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-24,200.0,1000.0,660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-24,1000.0,1500.0,1300.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-25,230.0,1130.0,660.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-26,1500.0,1700.0,1600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-26,230.0,1060.0,660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-26,900.0,1500.0,1300.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-27,1400.0,1600.0,1500.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-27,1000.0,1600.0,1300.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-28,1400.0,1600.0,1500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-28,200.0,1060.0,660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-28,900.0,1400.0,1200.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-29,1500.0,1700.0,1600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-05-29,200.0,930.0,600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-29,800.0,1300.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-30,1400.0,1600.0,1500.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-30,800.0,1300.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-05-31,1500.0,1700.0,1600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-05-31,800.0,1250.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-01,800.0,1300.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-02,1600.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-02,230.0,1130.0,800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-02,800.0,1250.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-03,1600.0,1800.0,1700.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-03,330.0,1860.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-03,1000.0,1500.0,1300.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-04,1600.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-04,330.0,1860.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-04,1000.0,1500.0,1300.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-05,1500.0,1700.0,1600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-05,330.0,1660.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-05,1500.0,2000.0,1800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-06,1400.0,1600.0,1500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-06,260.0,1330.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-06,1500.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-07,330.0,1730.0,1260.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-07,1400.0,2000.0,1700.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-08,330.0,1860.0,1260.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-08,1400.0,2000.0,1800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-09,1800.0,2200.0,2000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-09,330.0,2000.0,1330.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-09,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-10,460.0,2530.0,1530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-10,1500.0,2000.0,1800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-11,1800.0,2200.0,2000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-11,400.0,2330.0,1460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-11,1500.0,2500.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-12,1800.0,2200.0,2000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-12,330.0,2200.0,1330.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-12,2000.0,3000.0,2500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-13,1900.0,2300.0,2100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-13,330.0,2000.0,1330.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-13,1000.0,2000.0,1500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-14,330.0,2000.0,1330.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-14,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-15,330.0,2000.0,1330.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-15,1400.0,2000.0,1700.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-16,1200.0,1600.0,1400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-16,330.0,1800.0,1260.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-16,1600.0,2300.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-17,1200.0,1600.0,1400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-17,260.0,1660.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-17,1500.0,2200.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-18,1300.0,1700.0,1500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-18,260.0,1530.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-18,1400.0,2000.0,1600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-19,1200.0,1400.0,1300.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-19,230.0,1330.0,860.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-19,1400.0,1800.0,1600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-20,1500.0,1700.0,1600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-20,260.0,1460.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-20,1400.0,2000.0,1600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-21,1600.0,1800.0,1700.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-21,330.0,1530.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-21,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-22,330.0,1660.0,1060.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-22,1400.0,2000.0,1800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-23,1400.0,1600.0,1500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-23,330.0,1860.0,1130.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-23,1800.0,2300.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-24,1300.0,1500.0,1400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-24,330.0,2130.0,1460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-24,1800.0,2300.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-25,1400.0,1500.0,1400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-25,330.0,2130.0,1660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-25,2000.0,2600.0,2400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-26,1300.0,1500.0,1400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-26,330.0,2200.0,1530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-26,2000.0,2600.0,2400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-27,1400.0,1600.0,1500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-27,330.0,2330.0,1460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-27,1800.0,2300.0,2000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-28,330.0,2330.0,1660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-28,1500.0,2300.0,2000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-29,300.0,2330.0,1660.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-06-30,1400.0,2000.0,1700.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,FAQ,2025-06-30,330.0,2400.0,1660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-06-30,1400.0,2500.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,FAQ,2025-07-01,1700.0,2100.0,1900.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-01,1700.0,2100.0,1900.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-01,400.0,2600.0,1600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-07-01,2000.0,2600.0,2400.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-01,2000.0,2600.0,2400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-02,1600.0,2000.0,1800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,FAQ,2025-07-02,2400.0,2800.0,2600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-02,2400.0,2800.0,2600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-03,1700.0,2100.0,1900.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-03,400.0,2660.0,1660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-03,3000.0,4000.0,3500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-04,1700.0,2100.0,1900.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-04,330.0,2660.0,1660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-04,2000.0,3000.0,2500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-05,1600.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-05,330.0,2660.0,1600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-05,2500.0,3500.0,3000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-06,260.0,2330.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-06,2000.0,3200.0,2800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-07,2400.0,3000.0,2600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-07,330.0,2660.0,1530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-07,2000.0,3000.0,2500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-08,2400.0,3000.0,2600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-08,330.0,2660.0,1600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-08,2000.0,2800.0,2500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-09,2400.0,3000.0,2600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-09,330.0,2660.0,1600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-09,2000.0,2800.0,2500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-10,2400.0,3000.0,2600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-10,2000.0,2800.0,2400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-11,2200.0,2400.0,2300.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-11,330.0,2530.0,1460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-11,2000.0,3000.0,2500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-12,330.0,2530.0,1460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-12,1800.0,2500.0,2000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-13,330.0,2460.0,1460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-13,1800.0,2500.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-14,1600.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-14,330.0,2530.0,1530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-14,2000.0,2600.0,2400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-15,1400.0,2000.0,1600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-15,1800.0,2500.0,2100.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-16,1500.0,2100.0,1700.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-16,330.0,2530.0,1530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-16,1600.0,2400.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-17,1600.0,2200.0,1800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-17,330.0,2660.0,1530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-17,1500.0,2200.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-18,1600.0,2200.0,1800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-18,330.0,2660.0,1530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-18,1400.0,2000.0,1800.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-19,2400.0,3000.0,2600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-19,330.0,2660.0,1530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-19,1400.0,2000.0,1600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-20,330.0,2800.0,1530.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-20,1800.0,2500.0,2200.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-21,2500.0,3100.0,2700.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-21,330.0,2600.0,1460.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-21,1500.0,2500.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-22,2000.0,3100.0,2700.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-22,460.0,3330.0,1860.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-22,2000.0,3500.0,3000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-23,2400.0,3000.0,2700.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-23,460.0,3330.0,1860.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-23,2500.0,3500.0,3000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-24,460.0,3200.0,1660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-24,2500.0,3500.0,3000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-25,2200.0,3200.0,2700.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-25,2000.0,3000.0,2500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-26,530.0,3330.0,1800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-26,2000.0,3200.0,2500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-27,530.0,3660.0,1660.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-28,2400.0,2600.0,2500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-28,530.0,4000.0,2000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-28,2000.0,3000.0,2500.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-29,2500.0,3500.0,3000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-30,2400.0,2600.0,2500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-30,530.0,3860.0,1800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-30,2800.0,3400.0,3200.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-07-31,2200.0,2800.0,2500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-07-31,530.0,4000.0,1860.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-07-31,3000.0,3700.0,3500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-01,2200.0,2800.0,2500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-01,460.0,4000.0,2000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-01,2500.0,3500.0,3000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-02,2200.0,2800.0,2500.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-02,2400.0,3200.0,2800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-03,2500.0,3500.0,3000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-04,2800.0,3600.0,3200.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-05,460.0,4000.0,1930.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-05,2400.0,3300.0,3000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-06,2600.0,3000.0,2800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-06,460.0,4000.0,1930.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-06,2500.0,3500.0,3000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-07,2500.0,3000.0,2800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-07,460.0,3660.0,1660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-07,2600.0,3600.0,3000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-08,2600.0,3100.0,2900.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-08,460.0,3860.0,1800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-08,2000.0,3000.0,2500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-09,460.0,3860.0,1800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-10,460.0,3660.0,1660.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-10,2000.0,3000.0,2600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-11,3200.0,4000.0,3600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-11,530.0,4000.0,1860.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-11,2000.0,3000.0,2400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-12,2400.0,3000.0,2700.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-12,430.0,4130.0,2000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-12,2000.0,3000.0,2500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-13,3200.0,4000.0,3600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-13,530.0,4000.0,1860.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-13,2000.0,3000.0,2500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-14,3200.0,4000.0,3600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-14,2400.0,3000.0,2800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-15,530.0,4130.0,2000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-15,2000.0,3000.0,2500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-16,530.0,4000.0,1930.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-16,2400.0,3200.0,2800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-17,460.0,3930.0,1860.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-17,2500.0,3300.0,3000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-18,3200.0,3600.0,3400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-18,460.0,4000.0,1930.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-18,2500.0,3500.0,3000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-19,3200.0,4000.0,3600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-19,460.0,3860.0,1800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-19,3000.0,4000.0,3500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-20,3200.0,4000.0,3600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-20,460.0,4000.0,2000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-20,3500.0,4500.0,4000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-21,3200.0,3600.0,3400.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-21,3500.0,4500.0,4000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-22,3200.0,3600.0,3400.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-22,3500.0,4600.0,4000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-23,2400.0,4000.0,3000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-25,3600.0,4200.0,3800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-25,330.0,2660.0,1330.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-25,3500.0,4500.0,4000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-26,3600.0,4200.0,3800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-26,3500.0,4200.0,4000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-28,3600.0,4200.0,3800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-28,330.0,2330.0,1200.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-08-29,3500.0,4000.0,3700.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-29,260.0,2000.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-29,2000.0,3000.0,2500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-30,260.0,2000.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-08-30,1400.0,2000.0,1800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-08-31,260.0,2000.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-01,2000.0,2800.0,2600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-01,1000.0,2000.0,1500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-02,2200.0,2500.0,2400.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-02,1200.0,2200.0,1600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-03,2200.0,2500.0,2400.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-03,1000.0,2000.0,1500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-04,2200.0,2500.0,2400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-04,260.0,2000.0,1930.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-04,1600.0,2400.0,2000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-05,260.0,1860.0,860.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-05,1500.0,2200.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-06,2200.0,2500.0,2400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-06,200.0,1600.0,800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-06,1400.0,2000.0,1600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-07,1400.0,2200.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-08,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-08,260.0,1660.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-08,1200.0,2000.0,1600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-09,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-09,260.0,1400.0,860.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-09,1400.0,2000.0,1800.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-10,2000.0,2500.0,2300.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-10,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-10,300.0,1660.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-10,1200.0,2000.0,1600.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-11,1700.0,2000.0,1900.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-11,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-11,330.0,1730.0,1060.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-11,1400.0,2000.0,1800.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-12,1500.0,31150.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-12,1000.0,1200.0,1100.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-12,1200.0,2000.0,1600.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-13,1000.0,2000.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-13,1200.0,2000.0,1600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-14,1000.0,1800.0,1500.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-15,1000.0,1500.0,1300.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-15,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-15,260.0,1330.0,800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-15,1000.0,1800.0,1400.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-16,1000.0,2000.0,1500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-16,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-16,260.0,1460.0,800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-16,800.0,1500.0,1200.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-17,1000.0,1500.0,1330.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-17,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-17,330.0,1660.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-17,800.0,1500.0,1200.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-18,300.0,2000.0,1130.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-18,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-18,330.0,1800.0,1060.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-18,1000.0,1800.0,1400.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-19,1700.0,2500.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-19,1200.0,1600.0,1400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-19,330.0,2000.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-19,1000.0,1700.0,1400.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-20,800.0,1500.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-20,1200.0,1600.0,1400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-20,330.0,2000.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-20,1200.0,1800.0,1500.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-21,1500.0,2500.0,2000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-22,2900.0,3500.0,3000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-22,1500.0,1800.0,1600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-22,330.0,2660.0,1330.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-22,2000.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-23,1500.0,2500.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-23,1500.0,1700.0,1600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-23,2000.0,3000.0,2500.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-24,1000.0,2500.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-24,1400.0,1700.0,1600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-24,330.0,2000.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-24,1000.0,2000.0,1600.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-25,1800.0,2500.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-25,1000.0,1200.0,1100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-09-25,330.0,1730.0,800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-25,1000.0,2000.0,1600.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-26,900.0,1500.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-26,1000.0,1200.0,1100.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-26,1000.0,1800.0,1500.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-27,1500.0,2000.0,1600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-27,1000.0,2000.0,1600.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-09-29,1350.0,1800.0,1600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-29,2200.0,2800.0,2600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-29,1000.0,1800.0,1500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-09-30,2200.0,2800.0,2600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-09-30,1200.0,2000.0,1600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-01,800.0,1600.0,1200.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-10-02,900.0,1800.0,1000.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-10-02,330.0,2000.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-02,800.0,1250.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-10-03,700.0,1200.0,900.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-10-03,1700.0,1900.0,1800.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-10-03,330.0,1860.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-03,1000.0,1600.0,1400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-10-04,1600.0,1800.0,1700.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-10-04,330.0,1800.0,1060.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-04,1000.0,1800.0,1500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-10-05,330.0,1660.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-05,1000.0,1600.0,1400.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-10-06,1500.0,1700.0,1600.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-10-06,330.0,1730.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-06,1000.0,1800.0,1500.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-10-07,400.0,1000.0,800.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-07,800.0,1700.0,1200.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-10-08,450.0,1000.0,710.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-10-08,1500.0,1700.0,1600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-08,1000.0,1800.0,1600.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-10-09,900.0,1500.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-10-09,1500.0,1700.0,1600.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-09,1200.0,1800.0,1500.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-10-10,1000.0,1500.0,1200.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-10-10,300.0,1660.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-10,1000.0,1700.0,1400.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-10-11,900.0,1000.0,900.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-10-11,300.0,1660.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-12,1200.0,2000.0,1500.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-10-13,800.0,1500.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-10-13,1000.0,1400.0,1200.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-10-13,300.0,1800.0,1060.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-13,1000.0,1800.0,1500.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-10-14,1400.0,1600.0,1500.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-10-14,330.0,1800.0,1000.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-14,1000.0,2000.0,1600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-10-15,1200.0,1600.0,1400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-10-15,330.0,2000.0,1130.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-15,1200.0,2000.0,1600.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-10-16,800.0,1200.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-10-16,1400.0,1600.0,1500.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-16,800.0,1600.0,1200.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-10-17,800.0,1200.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-10-17,1400.0,1600.0,1500.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-17,800.0,1500.0,1250.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-10-18,1000.0,1300.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-10-18,1300.0,1500.0,1400.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-10-18,330.0,1660.0,1333.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-18,800.0,1600.0,1200.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-19,1000.0,1600.0,1400.0
+Karnataka,Bangalore,Ramanagara,Tomato,Tomato,Local,2025-10-20,1200.0,1800.0,1500.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-10-23,700.0,1500.0,1000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-10-23,1500.0,1700.0,1600.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-10-24,1600.0,1800.0,1700.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-10-28,2000.0,2200.0,2100.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-10-28,330.0,2330.0,1330.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Tomato,Local,2025-10-30,2000.0,2400.0,2200.0
+Karnataka,Kolar,Chintamani,Tomato,Tomato,Local,2025-11-02,300.0,1660.0,1000.0
+Karnataka,Kolar,Bangarpet,Tomato,Tomato,Local,2025-11-03,700.0,1300.0,1000.0
+Karnataka,Bangalore,Ramanagara APMC,Tomato,Tomato,Local,2025-12-03,3000.0,4200.0,3500.0
+Karnataka,Kolar,Bangarpet APMC,Tomato,Tomato,Local,2025-12-04,2000.0,2700.0,2500.0
+Karnataka,Bangalore,Ramanagara APMC,Tomato,Tomato,Local,2025-12-04,2500.0,3600.0,3200.0
+Karnataka,Bangalore,Ramanagara APMC,Tomato,Tomato,Local,2025-12-07,2000.0,3000.0,2500.0
+Karnataka,Kolar,Chintamani APMC,Tomato,Tomato,Local,2025-12-08,330.0,3000.0,1530.0
+Karnataka,Bangalore,Ramanagara APMC,Tomato,Tomato,Local,2025-12-08,2500.0,3500.0,3000.0
+Karnataka,Kolar,Bangarpet APMC,Tomato,Tomato,Local,2025-12-09,700.0,1300.0,1000.0
+Karnataka,Kolar,Chintamani APMC,Tomato,Tomato,Local,2025-12-09,330.0,2800.0,1460.0
+Karnataka,Bangalore,Ramanagara APMC,Tomato,Tomato,Local,2025-12-09,2000.0,3500.0,3000.0
+Karnataka,Kolar,Bangarpet APMC,Tomato,Tomato,Local,2025-12-10,1000.0,2500.0,1500.0
+Karnataka,Bangalore,Ramanagara APMC,Tomato,Tomato,Local,2025-12-13,2000.0,3500.0,3000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore APMC",Tomato,Tomato,Local,2025-12-15,3000.0,3500.0,3400.0
+Karnataka,Kolar,Chintamani APMC,Tomato,Tomato,Local,2025-12-15,400.0,3660.0,1730.0
+Karnataka,Bangalore,Ramanagara APMC,Tomato,Tomato,Local,2025-12-15,4000.0,5000.0,4500.0
+Karnataka,Bangalore,Ramanagara APMC,Tomato,Tomato,Local,2025-12-16,4000.0,5500.0,5000.0
+Karnataka,Kolar,Bangarpet APMC,Tomato,Tomato,Local,2025-12-17,1000.0,2000.0,1700.0
+Karnataka,Bangalore,Ramanagara APMC,Tomato,Tomato,Local,2025-12-17,4000.0,5000.0,4500.0
+Karnataka,Bangalore,Ramanagara APMC,Tomato,Tomato,Local,2025-12-18,4000.0,5000.0,4600.0
+Karnataka,Kolar,Bangarpet APMC,Tomato,Tomato,Local,2025-12-19,1000.0,3000.0,1700.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore APMC",Tomato,Tomato,Local,2025-12-19,3200.0,4000.0,3600.0
+Karnataka,Kolar,Bangarpet APMC,Tomato,Tomato,Local,2025-12-20,1000.0,2300.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore APMC",Tomato,Tomato,Local,2025-12-20,3200.0,4000.0,3600.0
+Karnataka,Kolar,Chintamani APMC,Tomato,Tomato,Local,2025-12-23,400.0,4200.0,2130.0
+Karnataka,Bangalore,Ramanagara APMC,Tomato,Tomato,Local,2025-12-27,5000.0,6500.0,6000.0
+Karnataka,Kolar,Bangarpet APMC,Tomato,Tomato,Local,2025-12-29,1000.0,2500.0,2300.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore APMC",Tomato,Tomato,Local,2025-12-29,3400.0,3900.0,3700.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore APMC",Tomato,Tomato,Local,2025-12-30,4000.0,4500.0,4300.0
+Karnataka,Kolar,Chintamani APMC,Tomato,Tomato,Local,2025-12-30,400.0,4330.0,2130.0
+Karnataka,Bangalore,Ramanagara APMC,Tomato,Tomato,Local,2025-12-30,4000.0,5500.0,5000.0
+Karnataka,Kolar,Bangarpet APMC,Tomato,Tomato,Local,2025-12-31,1500.0,2500.0,2000.0
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore APMC",Tomato,Tomato,Local,2025-12-31,4500.0,5000.0,4700.0
+Karnataka,Kolar,Chintamani APMC,Tomato,Tomato,Local,2025-12-31,400.0,4000.0,2130.0

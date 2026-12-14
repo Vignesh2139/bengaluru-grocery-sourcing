@@ -1,0 +1,17 @@
+vegetable,variety,grade,quantity_kg,comparable_days,days_alternative_cheaper,days_no_saving,mean_simulated_saving_inr,median_simulated_saving_inr
+Onion,Onion,FAQ,50,28,0,28,0.0,0.00
+Onion,Onion,FAQ,100,28,0,28,0.0,0.00
+Onion,Onion,FAQ,250,28,11,17,282.14,0.00
+Onion,Onion,FAQ,500,28,12,16,846.43,0.00
+Potato,Local,FAQ,50,29,0,29,0.0,0.00
+Potato,Local,FAQ,100,29,3,26,13.79,0.00
+Potato,Local,FAQ,250,29,5,24,179.31,0.00
+Potato,Local,FAQ,500,29,14,15,579.31,0.00
+Tomato,Tomato,FAQ,50,113,10,103,5.0,0.00
+Tomato,Tomato,FAQ,100,113,65,48,161.77,100.00
+Tomato,Tomato,FAQ,250,113,98,15,1007.3,950.00
+Tomato,Tomato,FAQ,500,113,102,11,2499.12,2550.00
+Tomato,Tomato,Local,50,83,22,61,74.22,0.00
+Tomato,Tomato,Local,100,83,40,43,344.1,0.00
+Tomato,Tomato,Local,250,83,62,21,1375.0,850.00
+Tomato,Tomato,Local,500,83,69,14,3222.29,2350.00

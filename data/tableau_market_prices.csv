@@ -1,0 +1,1050 @@
+price_date,market,district,vegetable,variety,grade,price_inr_per_kg,transport_inr,baseline_market
+2025-01-01,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-01,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,35.0000,250,Bengaluru APMC
+2025-01-01,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,35.0000,650,Bengaluru APMC
+2025-01-02,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-02,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,35.0000,250,Bengaluru APMC
+2025-01-02,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,30.0000,950,Bengaluru APMC
+2025-01-03,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-01-03,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,32.0000,250,Bengaluru APMC
+2025-01-04,Bangarpet APMC,Kolar,Onion,Onion,FAQ,38.0000,850,Bengaluru APMC
+2025-01-04,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,32.0000,250,Bengaluru APMC
+2025-01-05,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,30.0000,950,Bengaluru APMC
+2025-01-06,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-06,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,32.0000,250,Bengaluru APMC
+2025-01-06,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,30.0000,950,Bengaluru APMC
+2025-01-07,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-07,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,32.0000,250,Bengaluru APMC
+2025-01-07,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,25.0000,950,Bengaluru APMC
+2025-01-08,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-08,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,45.0000,650,Bengaluru APMC
+2025-01-09,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-09,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,23.0000,250,Bengaluru APMC
+2025-01-10,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-10,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,23.0000,250,Bengaluru APMC
+2025-01-11,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-13,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-14,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-15,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-15,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,28.0000,250,Bengaluru APMC
+2025-01-15,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,36.0000,650,Bengaluru APMC
+2025-01-16,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,28.0000,250,Bengaluru APMC
+2025-01-17,Bangarpet APMC,Kolar,Onion,Onion,FAQ,25.0000,850,Bengaluru APMC
+2025-01-17,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,28.0000,250,Bengaluru APMC
+2025-01-18,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-01-18,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,28.0000,250,Bengaluru APMC
+2025-01-18,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,34.0000,650,Bengaluru APMC
+2025-01-20,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-20,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,28.0000,250,Bengaluru APMC
+2025-01-21,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-01-21,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,30.0000,250,Bengaluru APMC
+2025-01-22,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-01-22,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,30.0000,250,Bengaluru APMC
+2025-01-23,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-23,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,34.0000,250,Bengaluru APMC
+2025-01-23,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,27.0000,950,Bengaluru APMC
+2025-01-24,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-24,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,34.0000,250,Bengaluru APMC
+2025-01-25,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-27,Bangarpet APMC,Kolar,Onion,Onion,FAQ,45.0000,850,Bengaluru APMC
+2025-01-27,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,28.0000,250,Bengaluru APMC
+2025-01-27,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,25.0000,950,Bengaluru APMC
+2025-01-28,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-28,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,28.0000,250,Bengaluru APMC
+2025-01-28,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,25.0000,950,Bengaluru APMC
+2025-01-29,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,28.0000,250,Bengaluru APMC
+2025-01-30,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-01-30,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,28.0000,250,Bengaluru APMC
+2025-01-30,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,22.0000,950,Bengaluru APMC
+2025-02-07,Bangarpet APMC,Kolar,Onion,Onion,FAQ,30.0000,850,Bengaluru APMC
+2025-02-07,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,25.0000,950,Bengaluru APMC
+2025-02-08,Bangarpet APMC,Kolar,Onion,Onion,FAQ,27.0000,850,Bengaluru APMC
+2025-02-08,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,25.0000,950,Bengaluru APMC
+2025-02-09,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,25.0000,950,Bengaluru APMC
+2025-02-10,Bangarpet APMC,Kolar,Onion,Onion,FAQ,28.0000,850,Bengaluru APMC
+2025-02-10,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,25.0000,950,Bengaluru APMC
+2025-02-11,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-02-11,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,32.0000,250,Bengaluru APMC
+2025-02-11,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,25.0000,950,Bengaluru APMC
+2025-02-12,Bangarpet APMC,Kolar,Onion,Onion,FAQ,40.0000,850,Bengaluru APMC
+2025-02-13,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-02-13,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,32.0000,250,Bengaluru APMC
+2025-02-13,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,25.0000,950,Bengaluru APMC
+2025-02-14,Bangarpet APMC,Kolar,Onion,Onion,FAQ,28.0000,850,Bengaluru APMC
+2025-02-14,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,32.0000,250,Bengaluru APMC
+2025-02-14,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,25.0000,950,Bengaluru APMC
+2025-02-15,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-02-15,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,32.0000,250,Bengaluru APMC
+2025-02-15,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,25.0000,950,Bengaluru APMC
+2025-02-15,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,36.0000,650,Bengaluru APMC
+2025-02-17,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-02-17,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,32.0000,250,Bengaluru APMC
+2025-02-18,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-02-18,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,32.0000,250,Bengaluru APMC
+2025-02-19,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-02-19,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,32.0000,250,Bengaluru APMC
+2025-02-19,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,36.0000,650,Bengaluru APMC
+2025-02-20,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-02-20,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,30.0000,250,Bengaluru APMC
+2025-02-21,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-02-21,Bengaluru APMC,Bengaluru Urban,Onion,Onion,FAQ,30.0000,250,Bengaluru APMC
+2025-02-24,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-02-25,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-02-25,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,25.0000,950,Bengaluru APMC
+2025-02-26,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-02-27,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-02-27,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,22.0000,950,Bengaluru APMC
+2025-02-28,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-02-28,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,25.0000,950,Bengaluru APMC
+2025-03-01,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-03-03,Bangarpet APMC,Kolar,Onion,Onion,FAQ,35.0000,850,Bengaluru APMC
+2025-03-13,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,20.0000,950,Bengaluru APMC
+2025-03-15,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,30.0000,650,Bengaluru APMC
+2025-03-19,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,32.0000,650,Bengaluru APMC
+2025-03-25,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,20.0000,950,Bengaluru APMC
+2025-03-27,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,20.0000,950,Bengaluru APMC
+2025-03-28,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-03-28,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,20.0000,650,Bengaluru APMC
+2025-04-04,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-04-05,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-04-05,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,20.0000,650,Bengaluru APMC
+2025-04-06,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-04-07,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-04-08,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,16.0000,950,Bengaluru APMC
+2025-04-10,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,17.0000,950,Bengaluru APMC
+2025-04-14,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,16.0000,950,Bengaluru APMC
+2025-04-15,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,16.0000,950,Bengaluru APMC
+2025-04-16,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,20.0000,650,Bengaluru APMC
+2025-04-18,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-04-20,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-04-21,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,16.0000,950,Bengaluru APMC
+2025-04-24,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,16.0000,950,Bengaluru APMC
+2025-04-25,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,20.0000,650,Bengaluru APMC
+2025-04-26,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,16.0000,950,Bengaluru APMC
+2025-04-27,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-04-28,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,15.0000,950,Bengaluru APMC
+2025-05-02,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,15.0000,950,Bengaluru APMC
+2025-05-03,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,20.0000,650,Bengaluru APMC
+2025-05-07,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-05-08,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,15.0000,950,Bengaluru APMC
+2025-05-09,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,18.0000,650,Bengaluru APMC
+2025-05-14,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,20.0000,650,Bengaluru APMC
+2025-05-16,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,15.0000,950,Bengaluru APMC
+2025-05-17,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,20.0000,650,Bengaluru APMC
+2025-05-21,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,20.0000,650,Bengaluru APMC
+2025-05-22,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,16.0000,950,Bengaluru APMC
+2025-05-23,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,20.0000,650,Bengaluru APMC
+2025-05-24,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,16.0000,950,Bengaluru APMC
+2025-05-25,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,15.0000,950,Bengaluru APMC
+2025-05-26,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,16.0000,950,Bengaluru APMC
+2025-05-27,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,16.0000,950,Bengaluru APMC
+2025-05-27,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,20.0000,650,Bengaluru APMC
+2025-06-03,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,16.0000,950,Bengaluru APMC
+2025-06-04,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,24.0000,650,Bengaluru APMC
+2025-06-05,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-06-06,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-06-06,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,24.0000,650,Bengaluru APMC
+2025-06-07,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-06-08,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,16.0000,950,Bengaluru APMC
+2025-06-09,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-06-11,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,24.0000,650,Bengaluru APMC
+2025-06-14,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-06-15,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,16.0000,950,Bengaluru APMC
+2025-06-16,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-06-17,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-06-18,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,24.0000,650,Bengaluru APMC
+2025-06-20,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-06-21,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-06-22,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-06-22,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Onion,Onion,FAQ,24.0000,650,Bengaluru APMC
+2025-06-23,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-06-24,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-06-26,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,15.0000,950,Bengaluru APMC
+2025-06-27,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-06-28,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-06-29,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,16.0000,950,Bengaluru APMC
+2025-06-30,Chintamani APMC,Chikkaballapur,Onion,Onion,FAQ,18.0000,950,Bengaluru APMC
+2025-01-01,Bangarpet APMC,Kolar,Potato,Local,FAQ,28.0000,850,Bengaluru APMC
+2025-01-01,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,27.0000,250,Bengaluru APMC
+2025-01-02,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,27.0000,250,Bengaluru APMC
+2025-01-02,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,30.0000,950,Bengaluru APMC
+2025-01-03,Bangarpet APMC,Kolar,Potato,Local,FAQ,27.0000,850,Bengaluru APMC
+2025-01-03,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,27.0000,250,Bengaluru APMC
+2025-01-03,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,25.0000,950,Bengaluru APMC
+2025-01-04,Bangarpet APMC,Kolar,Potato,Local,FAQ,27.0000,850,Bengaluru APMC
+2025-01-04,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,27.0000,250,Bengaluru APMC
+2025-01-05,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,25.0000,950,Bengaluru APMC
+2025-01-06,Bangarpet APMC,Kolar,Potato,Local,FAQ,28.0000,850,Bengaluru APMC
+2025-01-06,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,28.0000,250,Bengaluru APMC
+2025-01-06,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,20.0000,950,Bengaluru APMC
+2025-01-07,Bangarpet APMC,Kolar,Potato,Local,FAQ,25.0000,850,Bengaluru APMC
+2025-01-07,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,28.0000,250,Bengaluru APMC
+2025-01-07,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,20.0000,950,Bengaluru APMC
+2025-01-08,Bangarpet APMC,Kolar,Potato,Local,FAQ,23.0000,850,Bengaluru APMC
+2025-01-09,Bangarpet APMC,Kolar,Potato,Local,FAQ,28.0000,850,Bengaluru APMC
+2025-01-09,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,22.0000,250,Bengaluru APMC
+2025-01-09,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,20.0000,950,Bengaluru APMC
+2025-01-10,Bangarpet APMC,Kolar,Potato,Local,FAQ,25.0000,850,Bengaluru APMC
+2025-01-10,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,22.0000,250,Bengaluru APMC
+2025-01-11,Bangarpet APMC,Kolar,Potato,Local,FAQ,20.0000,850,Bengaluru APMC
+2025-01-13,Bangarpet APMC,Kolar,Potato,Local,FAQ,20.0000,850,Bengaluru APMC
+2025-01-14,Bangarpet APMC,Kolar,Potato,Local,FAQ,25.0000,850,Bengaluru APMC
+2025-01-15,Bangarpet APMC,Kolar,Potato,Local,FAQ,25.0000,850,Bengaluru APMC
+2025-01-15,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,25.0000,250,Bengaluru APMC
+2025-01-16,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,25.0000,250,Bengaluru APMC
+2025-01-17,Bangarpet APMC,Kolar,Potato,Local,FAQ,23.0000,850,Bengaluru APMC
+2025-01-17,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,25.0000,250,Bengaluru APMC
+2025-01-18,Bangarpet APMC,Kolar,Potato,Local,FAQ,20.0000,850,Bengaluru APMC
+2025-01-18,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,25.0000,250,Bengaluru APMC
+2025-01-20,Bangarpet APMC,Kolar,Potato,Local,FAQ,17.0000,850,Bengaluru APMC
+2025-01-20,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,25.0000,250,Bengaluru APMC
+2025-01-21,Bangarpet APMC,Kolar,Potato,Local,FAQ,25.0000,850,Bengaluru APMC
+2025-01-21,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,27.0000,250,Bengaluru APMC
+2025-01-22,Bangarpet APMC,Kolar,Potato,Local,FAQ,25.0000,850,Bengaluru APMC
+2025-01-22,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,27.0000,250,Bengaluru APMC
+2025-01-23,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,22.0000,250,Bengaluru APMC
+2025-01-23,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,20.0000,950,Bengaluru APMC
+2025-01-24,Bangarpet APMC,Kolar,Potato,Local,FAQ,25.0000,850,Bengaluru APMC
+2025-01-24,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,22.0000,250,Bengaluru APMC
+2025-01-25,Bangarpet APMC,Kolar,Potato,Local,FAQ,23.0000,850,Bengaluru APMC
+2025-01-27,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,22.0000,250,Bengaluru APMC
+2025-01-27,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,20.0000,950,Bengaluru APMC
+2025-01-28,Bangarpet APMC,Kolar,Potato,Local,FAQ,27.0000,850,Bengaluru APMC
+2025-01-28,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,22.0000,250,Bengaluru APMC
+2025-01-28,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,20.0000,950,Bengaluru APMC
+2025-01-29,Bangarpet APMC,Kolar,Potato,Local,FAQ,20.0000,850,Bengaluru APMC
+2025-01-29,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,22.0000,250,Bengaluru APMC
+2025-01-30,Bangarpet APMC,Kolar,Potato,Local,FAQ,26.0000,850,Bengaluru APMC
+2025-01-30,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,19.0000,250,Bengaluru APMC
+2025-01-30,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,20.0000,950,Bengaluru APMC
+2025-02-07,Bangarpet APMC,Kolar,Potato,Local,FAQ,20.0000,850,Bengaluru APMC
+2025-02-07,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,20.0000,950,Bengaluru APMC
+2025-02-08,Bangarpet APMC,Kolar,Potato,Local,FAQ,24.0000,850,Bengaluru APMC
+2025-02-08,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,20.0000,950,Bengaluru APMC
+2025-02-09,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,25.0000,950,Bengaluru APMC
+2025-02-10,Bangarpet APMC,Kolar,Potato,Local,FAQ,22.0000,850,Bengaluru APMC
+2025-02-10,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,20.0000,950,Bengaluru APMC
+2025-02-11,Bangarpet APMC,Kolar,Potato,Local,FAQ,17.0000,850,Bengaluru APMC
+2025-02-11,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,18.0000,250,Bengaluru APMC
+2025-02-11,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,20.0000,950,Bengaluru APMC
+2025-02-12,Bangarpet APMC,Kolar,Potato,Local,FAQ,20.0000,850,Bengaluru APMC
+2025-02-13,Bangarpet APMC,Kolar,Potato,Local,FAQ,15.0000,850,Bengaluru APMC
+2025-02-13,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,16.0000,250,Bengaluru APMC
+2025-02-13,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,20.0000,950,Bengaluru APMC
+2025-02-14,Bangarpet APMC,Kolar,Potato,Local,FAQ,13.0000,850,Bengaluru APMC
+2025-02-14,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,16.0000,250,Bengaluru APMC
+2025-02-14,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,11.0000,950,Bengaluru APMC
+2025-02-15,Bangarpet APMC,Kolar,Potato,Local,FAQ,15.0000,850,Bengaluru APMC
+2025-02-15,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,16.0000,250,Bengaluru APMC
+2025-02-15,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,20.0000,950,Bengaluru APMC
+2025-02-17,Bangarpet APMC,Kolar,Potato,Local,FAQ,25.0000,850,Bengaluru APMC
+2025-02-17,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,16.0000,250,Bengaluru APMC
+2025-02-18,Bangarpet APMC,Kolar,Potato,Local,FAQ,15.0000,850,Bengaluru APMC
+2025-02-18,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,15.0000,250,Bengaluru APMC
+2025-02-19,Bangarpet APMC,Kolar,Potato,Local,FAQ,20.0000,850,Bengaluru APMC
+2025-02-19,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,15.0000,250,Bengaluru APMC
+2025-02-20,Bangarpet APMC,Kolar,Potato,Local,FAQ,20.0000,850,Bengaluru APMC
+2025-02-20,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,15.0000,250,Bengaluru APMC
+2025-02-21,Bangarpet APMC,Kolar,Potato,Local,FAQ,25.0000,850,Bengaluru APMC
+2025-02-21,Bengaluru APMC,Bengaluru Urban,Potato,Local,FAQ,15.0000,250,Bengaluru APMC
+2025-02-22,Bangarpet APMC,Kolar,Potato,Local,FAQ,20.0000,850,Bengaluru APMC
+2025-02-24,Bangarpet APMC,Kolar,Potato,Local,FAQ,20.0000,850,Bengaluru APMC
+2025-02-25,Bangarpet APMC,Kolar,Potato,Local,FAQ,18.0000,850,Bengaluru APMC
+2025-02-25,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-02-26,Bangarpet APMC,Kolar,Potato,Local,FAQ,14.0000,850,Bengaluru APMC
+2025-02-27,Bangarpet APMC,Kolar,Potato,Local,FAQ,20.0000,850,Bengaluru APMC
+2025-02-27,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-02-28,Bangarpet APMC,Kolar,Potato,Local,FAQ,20.0000,850,Bengaluru APMC
+2025-02-28,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-03-01,Bangarpet APMC,Kolar,Potato,Local,FAQ,20.0000,850,Bengaluru APMC
+2025-03-03,Bangarpet APMC,Kolar,Potato,Local,FAQ,20.0000,850,Bengaluru APMC
+2025-03-13,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,20.0000,950,Bengaluru APMC
+2025-03-14,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-03-25,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-03-27,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-03-28,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,15.0000,950,Bengaluru APMC
+2025-04-04,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,15.0000,950,Bengaluru APMC
+2025-04-05,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,13.0000,950,Bengaluru APMC
+2025-04-06,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,15.0000,950,Bengaluru APMC
+2025-04-07,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,13.0000,950,Bengaluru APMC
+2025-04-08,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,15.0000,950,Bengaluru APMC
+2025-04-10,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,14.0000,950,Bengaluru APMC
+2025-04-14,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,15.0000,950,Bengaluru APMC
+2025-04-15,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,15.0000,950,Bengaluru APMC
+2025-04-18,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,17.0000,950,Bengaluru APMC
+2025-04-20,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,16.0000,950,Bengaluru APMC
+2025-04-21,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,15.0000,950,Bengaluru APMC
+2025-04-22,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-04-24,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,15.0000,950,Bengaluru APMC
+2025-04-25,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,20.0000,950,Bengaluru APMC
+2025-04-26,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-04-27,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-04-28,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,16.0000,950,Bengaluru APMC
+2025-05-02,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-05-07,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,17.0000,950,Bengaluru APMC
+2025-05-08,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-05-16,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-05-22,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-05-24,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-05-25,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-05-26,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-05-27,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-06-03,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-06-05,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,16.0000,950,Bengaluru APMC
+2025-06-06,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,16.0000,950,Bengaluru APMC
+2025-06-07,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,16.0000,950,Bengaluru APMC
+2025-06-08,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-06-09,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,16.0000,950,Bengaluru APMC
+2025-06-10,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-06-12,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-06-13,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-06-14,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-06-15,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-06-16,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-06-17,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,16.0000,950,Bengaluru APMC
+2025-06-19,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,16.0000,950,Bengaluru APMC
+2025-06-20,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,16.0000,950,Bengaluru APMC
+2025-06-21,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-06-22,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,17.0000,950,Bengaluru APMC
+2025-06-23,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-06-24,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,16.0000,950,Bengaluru APMC
+2025-06-26,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,15.0000,950,Bengaluru APMC
+2025-06-27,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-06-28,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,16.0000,950,Bengaluru APMC
+2025-06-29,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-06-30,Chintamani APMC,Chikkaballapur,Potato,Local,FAQ,18.0000,950,Bengaluru APMC
+2025-01-01,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,35.0000,850,Binny Mill APMC
+2025-01-01,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,14.0000,300,Binny Mill APMC
+2025-01-01,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-01-01,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-01-02,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,14.0000,300,Binny Mill APMC
+2025-01-02,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-01-02,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.0000,650,Binny Mill APMC
+2025-01-03,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,35.0000,850,Binny Mill APMC
+2025-01-03,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,12.0000,300,Binny Mill APMC
+2025-01-03,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.0000,650,Binny Mill APMC
+2025-01-04,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,35.0000,850,Binny Mill APMC
+2025-01-04,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,15.0000,300,Binny Mill APMC
+2025-01-04,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-01-04,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-01-05,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-01-05,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-01-06,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,5.0000,850,Binny Mill APMC
+2025-01-06,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,16.0000,300,Binny Mill APMC
+2025-01-06,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-01-06,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-01-07,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,5.0000,850,Binny Mill APMC
+2025-01-07,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,16.0000,300,Binny Mill APMC
+2025-01-07,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-01-07,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-01-08,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,6.0000,850,Binny Mill APMC
+2025-01-08,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-01-08,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-01-08,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-01-09,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,5.0000,850,Binny Mill APMC
+2025-01-09,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-01-09,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-01-09,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,14.0000,650,Binny Mill APMC
+2025-01-10,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.0000,850,Binny Mill APMC
+2025-01-10,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-01-10,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,14.0000,650,Binny Mill APMC
+2025-01-11,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.5000,850,Binny Mill APMC
+2025-01-11,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.0000,650,Binny Mill APMC
+2025-01-12,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,15.0000,650,Binny Mill APMC
+2025-01-13,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,6.0000,850,Binny Mill APMC
+2025-01-13,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,12.0000,300,Binny Mill APMC
+2025-01-13,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-01-14,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.5000,850,Binny Mill APMC
+2025-01-14,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-01-15,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.0000,850,Binny Mill APMC
+2025-01-15,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-01-15,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.0000,650,Binny Mill APMC
+2025-01-16,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-01-16,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,14.0000,650,Binny Mill APMC
+2025-01-17,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,8.0000,850,Binny Mill APMC
+2025-01-17,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-01-17,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-01-18,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,6.0000,850,Binny Mill APMC
+2025-01-18,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-01-18,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-01-19,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-01-20,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.5000,850,Binny Mill APMC
+2025-01-20,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-01-20,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,15.0000,650,Binny Mill APMC
+2025-01-21,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.0000,850,Binny Mill APMC
+2025-01-21,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-01-21,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-01-22,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.0000,850,Binny Mill APMC
+2025-01-22,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-01-22,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,8.0000,950,Binny Mill APMC
+2025-01-22,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.0000,650,Binny Mill APMC
+2025-01-23,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.0000,850,Binny Mill APMC
+2025-01-23,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-01-23,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.0000,650,Binny Mill APMC
+2025-01-24,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,8.0000,850,Binny Mill APMC
+2025-01-24,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-01-24,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-01-25,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.0000,850,Binny Mill APMC
+2025-01-25,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,15.0000,650,Binny Mill APMC
+2025-01-27,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.5000,850,Binny Mill APMC
+2025-01-27,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,12.0000,300,Binny Mill APMC
+2025-01-27,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.5000,650,Binny Mill APMC
+2025-01-28,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,3.5000,850,Binny Mill APMC
+2025-01-28,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,12.0000,300,Binny Mill APMC
+2025-01-28,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,8.0000,950,Binny Mill APMC
+2025-01-28,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-01-29,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,12.0000,300,Binny Mill APMC
+2025-01-29,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,7.3000,950,Binny Mill APMC
+2025-01-29,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-01-30,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,2.5000,850,Binny Mill APMC
+2025-01-30,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-01-30,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,8.0000,950,Binny Mill APMC
+2025-01-30,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,14.0000,650,Binny Mill APMC
+2025-02-06,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,14.0000,300,Binny Mill APMC
+2025-02-07,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,3.5000,850,Binny Mill APMC
+2025-02-07,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,14.0000,300,Binny Mill APMC
+2025-02-07,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,10.0000,950,Binny Mill APMC
+2025-02-07,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,15.0000,650,Binny Mill APMC
+2025-02-08,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,9.0000,850,Binny Mill APMC
+2025-02-08,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,10.0000,950,Binny Mill APMC
+2025-02-08,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,15.0000,650,Binny Mill APMC
+2025-02-09,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,10.0000,950,Binny Mill APMC
+2025-02-10,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,10.0000,850,Binny Mill APMC
+2025-02-10,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,18.0000,300,Binny Mill APMC
+2025-02-10,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,10.0000,950,Binny Mill APMC
+2025-02-10,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,16.0000,650,Binny Mill APMC
+2025-02-11,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,9.0000,850,Binny Mill APMC
+2025-02-11,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,18.0000,300,Binny Mill APMC
+2025-02-11,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,16.0000,650,Binny Mill APMC
+2025-02-12,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,6.7000,850,Binny Mill APMC
+2025-02-12,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,19.0000,300,Binny Mill APMC
+2025-02-12,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.6000,950,Binny Mill APMC
+2025-02-12,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,14.0000,650,Binny Mill APMC
+2025-02-13,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,5.0000,850,Binny Mill APMC
+2025-02-13,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,18.0000,300,Binny Mill APMC
+2025-02-13,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-02-13,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.5000,650,Binny Mill APMC
+2025-02-14,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,9.0000,850,Binny Mill APMC
+2025-02-14,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,18.0000,300,Binny Mill APMC
+2025-02-14,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-02-14,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.0000,650,Binny Mill APMC
+2025-02-15,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,9.0000,850,Binny Mill APMC
+2025-02-15,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,18.0000,300,Binny Mill APMC
+2025-02-15,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.6000,950,Binny Mill APMC
+2025-02-15,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.0000,650,Binny Mill APMC
+2025-02-16,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,15.0000,650,Binny Mill APMC
+2025-02-17,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,6.0000,850,Binny Mill APMC
+2025-02-17,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,18.0000,300,Binny Mill APMC
+2025-02-17,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,14.0000,650,Binny Mill APMC
+2025-02-18,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,8.5000,850,Binny Mill APMC
+2025-02-18,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,19.0000,300,Binny Mill APMC
+2025-02-18,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-02-19,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,7.5000,850,Binny Mill APMC
+2025-02-19,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,19.0000,300,Binny Mill APMC
+2025-02-19,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-02-20,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,8.0000,850,Binny Mill APMC
+2025-02-20,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-02-20,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-02-21,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,8.0000,850,Binny Mill APMC
+2025-02-21,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-02-21,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-02-22,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.5000,850,Binny Mill APMC
+2025-02-22,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-02-24,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.5000,850,Binny Mill APMC
+2025-02-24,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-02-24,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-02-24,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-02-25,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.5000,850,Binny Mill APMC
+2025-02-25,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-02-25,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-02-25,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-02-26,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.0000,850,Binny Mill APMC
+2025-02-26,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-02-26,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-02-27,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,6.0000,850,Binny Mill APMC
+2025-02-27,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,10.0000,300,Binny Mill APMC
+2025-02-27,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-02-27,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,7.0000,650,Binny Mill APMC
+2025-02-28,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.5000,850,Binny Mill APMC
+2025-02-28,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-02-28,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-02-28,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-03-01,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,4.5000,850,Binny Mill APMC
+2025-03-01,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-03-01,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-03-02,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-03-03,Bangarpet APMC,Kolar,Tomato,Tomato,FAQ,6.0000,850,Binny Mill APMC
+2025-03-03,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-03-10,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-03-11,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-03-11,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-03-12,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-03-12,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,4.6000,950,Binny Mill APMC
+2025-03-12,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,5.0000,650,Binny Mill APMC
+2025-03-13,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,12.0000,300,Binny Mill APMC
+2025-03-13,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,4.6000,950,Binny Mill APMC
+2025-03-13,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,5.0000,650,Binny Mill APMC
+2025-03-14,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-03-14,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,4.6000,950,Binny Mill APMC
+2025-03-14,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,5.0000,650,Binny Mill APMC
+2025-03-15,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-03-15,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,5.0000,650,Binny Mill APMC
+2025-03-16,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,5.0000,650,Binny Mill APMC
+2025-03-17,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,14.0000,300,Binny Mill APMC
+2025-03-17,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-03-18,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,12.0000,300,Binny Mill APMC
+2025-03-18,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-03-19,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-03-19,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-03-20,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-03-20,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-03-21,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-03-21,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,6.0000,650,Binny Mill APMC
+2025-03-22,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,5.0000,650,Binny Mill APMC
+2025-03-23,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,5.0000,650,Binny Mill APMC
+2025-03-24,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,12.0000,300,Binny Mill APMC
+2025-03-24,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,4.6000,950,Binny Mill APMC
+2025-03-24,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,6.0000,650,Binny Mill APMC
+2025-03-25,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,12.0000,300,Binny Mill APMC
+2025-03-25,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,4.6000,950,Binny Mill APMC
+2025-03-25,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,6.5000,650,Binny Mill APMC
+2025-03-26,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-03-26,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-03-26,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,6.0000,650,Binny Mill APMC
+2025-03-27,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,12.0000,300,Binny Mill APMC
+2025-03-27,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,4.6000,950,Binny Mill APMC
+2025-03-27,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,6.0000,650,Binny Mill APMC
+2025-03-28,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,12.5000,300,Binny Mill APMC
+2025-03-28,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,4.6000,950,Binny Mill APMC
+2025-03-28,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,5.0000,650,Binny Mill APMC
+2025-03-29,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,12.0000,300,Binny Mill APMC
+2025-03-29,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,5.0000,650,Binny Mill APMC
+2025-03-31,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,6.0000,650,Binny Mill APMC
+2025-04-03,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,5.0000,650,Binny Mill APMC
+2025-04-04,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-04-04,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-04-04,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,5.0000,650,Binny Mill APMC
+2025-04-05,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-04-05,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-04-05,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,6.0000,650,Binny Mill APMC
+2025-04-06,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.6000,950,Binny Mill APMC
+2025-04-06,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,6.0000,650,Binny Mill APMC
+2025-04-07,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,14.0000,300,Binny Mill APMC
+2025-04-07,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-04-07,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,24.0000,650,Binny Mill APMC
+2025-04-08,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-04-08,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-04-08,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-04-09,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-04-09,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-04-10,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-04-11,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-04-11,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-04-12,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-04-13,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-04-14,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-04-14,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.0000,650,Binny Mill APMC
+2025-04-15,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-04-15,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-04-15,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.0000,650,Binny Mill APMC
+2025-04-16,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-04-16,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-04-16,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-04-17,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,9.0000,300,Binny Mill APMC
+2025-04-17,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,8.0000,650,Binny Mill APMC
+2025-04-18,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-04-18,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-04-19,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,9.0000,300,Binny Mill APMC
+2025-04-19,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-04-19,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-04-20,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,14.0000,650,Binny Mill APMC
+2025-04-21,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-04-21,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-04-21,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-04-22,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-04-22,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-04-22,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,14.0000,650,Binny Mill APMC
+2025-04-23,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-04-23,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-04-23,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.0000,650,Binny Mill APMC
+2025-04-24,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-04-24,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,4.6000,950,Binny Mill APMC
+2025-04-24,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.0000,650,Binny Mill APMC
+2025-04-25,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-04-25,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,4.6000,950,Binny Mill APMC
+2025-04-25,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-04-26,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,11.0000,650,Binny Mill APMC
+2025-04-28,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,9.0000,300,Binny Mill APMC
+2025-04-28,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-04-28,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-04-29,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,9.0000,300,Binny Mill APMC
+2025-04-29,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,11.0000,650,Binny Mill APMC
+2025-04-30,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-05-01,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-05-01,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-05-02,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,10.0000,300,Binny Mill APMC
+2025-05-02,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.0000,950,Binny Mill APMC
+2025-05-02,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,11.0000,650,Binny Mill APMC
+2025-05-03,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,10.0000,300,Binny Mill APMC
+2025-05-03,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,4.6000,950,Binny Mill APMC
+2025-05-03,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,11.0000,650,Binny Mill APMC
+2025-05-04,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-05-05,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-05-06,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,11.0000,650,Binny Mill APMC
+2025-05-07,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,4.6000,950,Binny Mill APMC
+2025-05-07,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.0000,650,Binny Mill APMC
+2025-05-08,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-05-08,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.0000,650,Binny Mill APMC
+2025-05-09,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-05-10,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-05-11,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-05-12,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,12.0000,300,Binny Mill APMC
+2025-05-12,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,14.0000,650,Binny Mill APMC
+2025-05-13,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,12.0000,300,Binny Mill APMC
+2025-05-13,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,14.0000,650,Binny Mill APMC
+2025-05-14,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,12.0000,300,Binny Mill APMC
+2025-05-14,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.3000,950,Binny Mill APMC
+2025-05-14,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,14.0000,650,Binny Mill APMC
+2025-05-15,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-05-15,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,5.6000,950,Binny Mill APMC
+2025-05-15,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,11.5000,650,Binny Mill APMC
+2025-05-16,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-05-16,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,4.6000,950,Binny Mill APMC
+2025-05-16,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-05-17,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,11.0000,300,Binny Mill APMC
+2025-05-17,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-05-17,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-05-18,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,14.0000,650,Binny Mill APMC
+2025-05-19,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,15.0000,300,Binny Mill APMC
+2025-05-19,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,14.0000,650,Binny Mill APMC
+2025-05-20,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,15.0000,300,Binny Mill APMC
+2025-05-20,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,14.0000,650,Binny Mill APMC
+2025-05-21,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,16.0000,300,Binny Mill APMC
+2025-05-21,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-05-22,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,17.0000,300,Binny Mill APMC
+2025-05-22,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.6000,950,Binny Mill APMC
+2025-05-22,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,14.0000,650,Binny Mill APMC
+2025-05-23,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,17.0000,300,Binny Mill APMC
+2025-05-23,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.6000,950,Binny Mill APMC
+2025-05-23,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-05-24,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.6000,950,Binny Mill APMC
+2025-05-24,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-05-25,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.6000,950,Binny Mill APMC
+2025-05-26,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,16.0000,300,Binny Mill APMC
+2025-05-26,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.6000,950,Binny Mill APMC
+2025-05-26,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-05-27,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,15.0000,300,Binny Mill APMC
+2025-05-27,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-05-28,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,15.0000,300,Binny Mill APMC
+2025-05-28,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.6000,950,Binny Mill APMC
+2025-05-28,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,12.0000,650,Binny Mill APMC
+2025-05-29,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,16.0000,300,Binny Mill APMC
+2025-05-29,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,6.0000,950,Binny Mill APMC
+2025-05-29,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-05-30,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,15.0000,300,Binny Mill APMC
+2025-05-30,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-05-31,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,16.0000,300,Binny Mill APMC
+2025-05-31,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-06-01,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-06-02,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,18.0000,300,Binny Mill APMC
+2025-06-02,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,8.0000,950,Binny Mill APMC
+2025-06-02,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,10.0000,650,Binny Mill APMC
+2025-06-03,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,17.0000,300,Binny Mill APMC
+2025-06-03,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,12.0000,950,Binny Mill APMC
+2025-06-03,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-06-04,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,18.0000,300,Binny Mill APMC
+2025-06-04,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,12.0000,950,Binny Mill APMC
+2025-06-04,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,13.0000,650,Binny Mill APMC
+2025-06-05,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,16.0000,300,Binny Mill APMC
+2025-06-05,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,10.0000,950,Binny Mill APMC
+2025-06-05,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,18.0000,650,Binny Mill APMC
+2025-06-06,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,15.0000,300,Binny Mill APMC
+2025-06-06,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,10.0000,950,Binny Mill APMC
+2025-06-06,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,18.0000,650,Binny Mill APMC
+2025-06-07,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,12.6000,950,Binny Mill APMC
+2025-06-07,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,17.0000,650,Binny Mill APMC
+2025-06-08,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,12.6000,950,Binny Mill APMC
+2025-06-08,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,18.0000,650,Binny Mill APMC
+2025-06-09,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,20.0000,300,Binny Mill APMC
+2025-06-09,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,13.3000,950,Binny Mill APMC
+2025-06-09,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,16.0000,650,Binny Mill APMC
+2025-06-10,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,15.3000,950,Binny Mill APMC
+2025-06-10,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,18.0000,650,Binny Mill APMC
+2025-06-11,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,20.0000,300,Binny Mill APMC
+2025-06-11,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,14.6000,950,Binny Mill APMC
+2025-06-11,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,20.0000,650,Binny Mill APMC
+2025-06-12,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,20.0000,300,Binny Mill APMC
+2025-06-12,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,13.3000,950,Binny Mill APMC
+2025-06-12,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,25.0000,650,Binny Mill APMC
+2025-06-13,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,21.0000,300,Binny Mill APMC
+2025-06-13,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,13.3000,950,Binny Mill APMC
+2025-06-13,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,15.0000,650,Binny Mill APMC
+2025-06-14,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,13.3000,950,Binny Mill APMC
+2025-06-14,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,18.0000,650,Binny Mill APMC
+2025-06-15,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,13.3000,950,Binny Mill APMC
+2025-06-15,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,17.0000,650,Binny Mill APMC
+2025-06-16,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,14.0000,300,Binny Mill APMC
+2025-06-16,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,12.6000,950,Binny Mill APMC
+2025-06-16,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,20.0000,650,Binny Mill APMC
+2025-06-17,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,14.0000,300,Binny Mill APMC
+2025-06-17,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,10.0000,950,Binny Mill APMC
+2025-06-17,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,20.0000,650,Binny Mill APMC
+2025-06-18,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,15.0000,300,Binny Mill APMC
+2025-06-18,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,10.0000,950,Binny Mill APMC
+2025-06-18,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,16.0000,650,Binny Mill APMC
+2025-06-19,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,13.0000,300,Binny Mill APMC
+2025-06-19,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,8.6000,950,Binny Mill APMC
+2025-06-19,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,16.0000,650,Binny Mill APMC
+2025-06-20,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,16.0000,300,Binny Mill APMC
+2025-06-20,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,10.0000,950,Binny Mill APMC
+2025-06-20,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,16.0000,650,Binny Mill APMC
+2025-06-21,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,17.0000,300,Binny Mill APMC
+2025-06-21,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,10.0000,950,Binny Mill APMC
+2025-06-21,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,16.0000,650,Binny Mill APMC
+2025-06-22,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,10.6000,950,Binny Mill APMC
+2025-06-22,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,18.0000,650,Binny Mill APMC
+2025-06-23,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,15.0000,300,Binny Mill APMC
+2025-06-23,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,11.3000,950,Binny Mill APMC
+2025-06-23,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,20.0000,650,Binny Mill APMC
+2025-06-24,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,14.0000,300,Binny Mill APMC
+2025-06-24,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,14.6000,950,Binny Mill APMC
+2025-06-24,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,20.0000,650,Binny Mill APMC
+2025-06-25,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,14.0000,300,Binny Mill APMC
+2025-06-25,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,16.6000,950,Binny Mill APMC
+2025-06-25,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,24.0000,650,Binny Mill APMC
+2025-06-26,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,14.0000,300,Binny Mill APMC
+2025-06-26,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,15.3000,950,Binny Mill APMC
+2025-06-26,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,24.0000,650,Binny Mill APMC
+2025-06-27,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,15.0000,300,Binny Mill APMC
+2025-06-27,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,14.6000,950,Binny Mill APMC
+2025-06-27,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,20.0000,650,Binny Mill APMC
+2025-06-28,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,16.6000,950,Binny Mill APMC
+2025-06-28,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,20.0000,650,Binny Mill APMC
+2025-06-29,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,16.6000,950,Binny Mill APMC
+2025-06-30,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,17.0000,300,Binny Mill APMC
+2025-06-30,Chintamani APMC,Chikkaballapur,Tomato,Tomato,FAQ,16.6000,950,Binny Mill APMC
+2025-06-30,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,20.0000,650,Binny Mill APMC
+2025-07-01,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,FAQ,19.0000,300,Binny Mill APMC
+2025-07-01,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,24.0000,650,Binny Mill APMC
+2025-07-02,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,FAQ,26.0000,650,Binny Mill APMC
+2025-07-01,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,19.0000,300,Binny Mill APMC
+2025-07-01,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,16.0000,950,Binny Mill APMC
+2025-07-01,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,24.0000,650,Binny Mill APMC
+2025-07-02,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,18.0000,300,Binny Mill APMC
+2025-07-02,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,26.0000,650,Binny Mill APMC
+2025-07-03,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,19.0000,300,Binny Mill APMC
+2025-07-03,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,16.6000,950,Binny Mill APMC
+2025-07-03,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,35.0000,650,Binny Mill APMC
+2025-07-04,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,19.0000,300,Binny Mill APMC
+2025-07-04,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,16.6000,950,Binny Mill APMC
+2025-07-04,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-07-05,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,18.0000,300,Binny Mill APMC
+2025-07-05,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,16.0000,950,Binny Mill APMC
+2025-07-05,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-07-06,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,12.0000,950,Binny Mill APMC
+2025-07-06,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,28.0000,650,Binny Mill APMC
+2025-07-07,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,26.0000,300,Binny Mill APMC
+2025-07-07,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,15.3000,950,Binny Mill APMC
+2025-07-07,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-07-08,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,26.0000,300,Binny Mill APMC
+2025-07-08,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,16.0000,950,Binny Mill APMC
+2025-07-08,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-07-09,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,26.0000,300,Binny Mill APMC
+2025-07-09,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,16.0000,950,Binny Mill APMC
+2025-07-09,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-07-10,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,26.0000,300,Binny Mill APMC
+2025-07-10,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,24.0000,650,Binny Mill APMC
+2025-07-11,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,23.0000,300,Binny Mill APMC
+2025-07-11,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,14.6000,950,Binny Mill APMC
+2025-07-11,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-07-12,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,14.6000,950,Binny Mill APMC
+2025-07-12,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,20.0000,650,Binny Mill APMC
+2025-07-13,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,14.6000,950,Binny Mill APMC
+2025-07-13,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,20.0000,650,Binny Mill APMC
+2025-07-14,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,18.0000,300,Binny Mill APMC
+2025-07-14,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,15.3000,950,Binny Mill APMC
+2025-07-14,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,24.0000,650,Binny Mill APMC
+2025-07-15,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,16.0000,300,Binny Mill APMC
+2025-07-15,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,21.0000,650,Binny Mill APMC
+2025-07-16,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,17.0000,300,Binny Mill APMC
+2025-07-16,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,15.3000,950,Binny Mill APMC
+2025-07-16,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,20.0000,650,Binny Mill APMC
+2025-07-17,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,18.0000,300,Binny Mill APMC
+2025-07-17,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,15.3000,950,Binny Mill APMC
+2025-07-17,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,20.0000,650,Binny Mill APMC
+2025-07-18,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,18.0000,300,Binny Mill APMC
+2025-07-18,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,15.3000,950,Binny Mill APMC
+2025-07-18,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,18.0000,650,Binny Mill APMC
+2025-07-19,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,26.0000,300,Binny Mill APMC
+2025-07-19,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,15.3000,950,Binny Mill APMC
+2025-07-19,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,16.0000,650,Binny Mill APMC
+2025-07-20,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,15.3000,950,Binny Mill APMC
+2025-07-20,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,22.0000,650,Binny Mill APMC
+2025-07-21,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,27.0000,300,Binny Mill APMC
+2025-07-21,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,14.6000,950,Binny Mill APMC
+2025-07-21,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,20.0000,650,Binny Mill APMC
+2025-07-22,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,27.0000,300,Binny Mill APMC
+2025-07-22,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,18.6000,950,Binny Mill APMC
+2025-07-22,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-07-23,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,27.0000,300,Binny Mill APMC
+2025-07-23,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,18.6000,950,Binny Mill APMC
+2025-07-23,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-07-24,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,16.6000,950,Binny Mill APMC
+2025-07-24,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-07-25,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,27.0000,300,Binny Mill APMC
+2025-07-25,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-07-26,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,18.0000,950,Binny Mill APMC
+2025-07-26,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-07-27,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,16.6000,950,Binny Mill APMC
+2025-07-28,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,25.0000,300,Binny Mill APMC
+2025-07-28,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,20.0000,950,Binny Mill APMC
+2025-07-28,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-07-29,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-07-30,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,25.0000,300,Binny Mill APMC
+2025-07-30,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,18.0000,950,Binny Mill APMC
+2025-07-30,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,32.0000,650,Binny Mill APMC
+2025-07-31,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,25.0000,300,Binny Mill APMC
+2025-07-31,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,18.6000,950,Binny Mill APMC
+2025-07-31,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,35.0000,650,Binny Mill APMC
+2025-08-01,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,25.0000,300,Binny Mill APMC
+2025-08-01,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,20.0000,950,Binny Mill APMC
+2025-08-01,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-08-02,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,25.0000,300,Binny Mill APMC
+2025-08-02,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,28.0000,650,Binny Mill APMC
+2025-08-03,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-08-04,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,32.0000,650,Binny Mill APMC
+2025-08-05,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,19.3000,950,Binny Mill APMC
+2025-08-05,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-08-06,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,28.0000,300,Binny Mill APMC
+2025-08-06,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,19.3000,950,Binny Mill APMC
+2025-08-06,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-08-07,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,28.0000,300,Binny Mill APMC
+2025-08-07,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,16.6000,950,Binny Mill APMC
+2025-08-07,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-08-08,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,29.0000,300,Binny Mill APMC
+2025-08-08,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,18.0000,950,Binny Mill APMC
+2025-08-08,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-08-09,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,18.0000,950,Binny Mill APMC
+2025-08-10,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,16.6000,950,Binny Mill APMC
+2025-08-10,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,26.0000,650,Binny Mill APMC
+2025-08-11,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,36.0000,300,Binny Mill APMC
+2025-08-11,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,18.6000,950,Binny Mill APMC
+2025-08-11,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,24.0000,650,Binny Mill APMC
+2025-08-12,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,27.0000,300,Binny Mill APMC
+2025-08-12,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,20.0000,950,Binny Mill APMC
+2025-08-12,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-08-13,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,36.0000,300,Binny Mill APMC
+2025-08-13,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,18.6000,950,Binny Mill APMC
+2025-08-13,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-08-14,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,36.0000,300,Binny Mill APMC
+2025-08-14,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,28.0000,650,Binny Mill APMC
+2025-08-15,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,20.0000,950,Binny Mill APMC
+2025-08-15,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-08-16,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,19.3000,950,Binny Mill APMC
+2025-08-16,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,28.0000,650,Binny Mill APMC
+2025-08-17,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,18.6000,950,Binny Mill APMC
+2025-08-17,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-08-18,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,34.0000,300,Binny Mill APMC
+2025-08-18,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,19.3000,950,Binny Mill APMC
+2025-08-18,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-08-19,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,36.0000,300,Binny Mill APMC
+2025-08-19,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,18.0000,950,Binny Mill APMC
+2025-08-19,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,35.0000,650,Binny Mill APMC
+2025-08-20,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,36.0000,300,Binny Mill APMC
+2025-08-20,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,20.0000,950,Binny Mill APMC
+2025-08-20,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,40.0000,650,Binny Mill APMC
+2025-08-21,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,34.0000,300,Binny Mill APMC
+2025-08-21,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,40.0000,650,Binny Mill APMC
+2025-08-22,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,34.0000,300,Binny Mill APMC
+2025-08-22,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,40.0000,650,Binny Mill APMC
+2025-08-23,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-08-25,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,38.0000,300,Binny Mill APMC
+2025-08-25,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,13.3000,950,Binny Mill APMC
+2025-08-25,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,40.0000,650,Binny Mill APMC
+2025-08-26,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,38.0000,300,Binny Mill APMC
+2025-08-26,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,40.0000,650,Binny Mill APMC
+2025-08-28,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,38.0000,300,Binny Mill APMC
+2025-08-28,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,12.0000,950,Binny Mill APMC
+2025-08-29,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,37.0000,300,Binny Mill APMC
+2025-08-29,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.0000,950,Binny Mill APMC
+2025-08-29,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-08-30,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.0000,950,Binny Mill APMC
+2025-08-30,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,18.0000,650,Binny Mill APMC
+2025-08-31,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.0000,950,Binny Mill APMC
+2025-09-01,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,26.0000,300,Binny Mill APMC
+2025-09-01,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,15.0000,650,Binny Mill APMC
+2025-09-02,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,24.0000,300,Binny Mill APMC
+2025-09-02,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,16.0000,650,Binny Mill APMC
+2025-09-03,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,24.0000,300,Binny Mill APMC
+2025-09-03,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,15.0000,650,Binny Mill APMC
+2025-09-04,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,24.0000,300,Binny Mill APMC
+2025-09-04,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,19.3000,950,Binny Mill APMC
+2025-09-04,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,20.0000,650,Binny Mill APMC
+2025-09-05,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,8.6000,950,Binny Mill APMC
+2025-09-05,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,20.0000,650,Binny Mill APMC
+2025-09-06,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,24.0000,300,Binny Mill APMC
+2025-09-06,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,8.0000,950,Binny Mill APMC
+2025-09-06,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,16.0000,650,Binny Mill APMC
+2025-09-07,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,20.0000,650,Binny Mill APMC
+2025-09-08,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,11.0000,300,Binny Mill APMC
+2025-09-08,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.0000,950,Binny Mill APMC
+2025-09-08,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,16.0000,650,Binny Mill APMC
+2025-09-09,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,11.0000,300,Binny Mill APMC
+2025-09-09,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,8.6000,950,Binny Mill APMC
+2025-09-09,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,18.0000,650,Binny Mill APMC
+2025-09-10,Bangarpet APMC,Kolar,Tomato,Tomato,Local,23.0000,850,Binny Mill APMC
+2025-09-10,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,11.0000,300,Binny Mill APMC
+2025-09-10,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.0000,950,Binny Mill APMC
+2025-09-10,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,16.0000,650,Binny Mill APMC
+2025-09-11,Bangarpet APMC,Kolar,Tomato,Tomato,Local,19.0000,850,Binny Mill APMC
+2025-09-11,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,11.0000,300,Binny Mill APMC
+2025-09-11,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.6000,950,Binny Mill APMC
+2025-09-11,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,18.0000,650,Binny Mill APMC
+2025-09-12,Bangarpet APMC,Kolar,Tomato,Tomato,Local,20.0000,850,Binny Mill APMC
+2025-09-12,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,11.0000,300,Binny Mill APMC
+2025-09-12,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,16.0000,650,Binny Mill APMC
+2025-09-13,Bangarpet APMC,Kolar,Tomato,Tomato,Local,12.0000,850,Binny Mill APMC
+2025-09-13,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,16.0000,650,Binny Mill APMC
+2025-09-14,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,15.0000,650,Binny Mill APMC
+2025-09-15,Bangarpet APMC,Kolar,Tomato,Tomato,Local,13.0000,850,Binny Mill APMC
+2025-09-15,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,11.0000,300,Binny Mill APMC
+2025-09-15,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,8.0000,950,Binny Mill APMC
+2025-09-15,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,14.0000,650,Binny Mill APMC
+2025-09-16,Bangarpet APMC,Kolar,Tomato,Tomato,Local,15.0000,850,Binny Mill APMC
+2025-09-16,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,11.0000,300,Binny Mill APMC
+2025-09-16,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,8.0000,950,Binny Mill APMC
+2025-09-16,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,12.0000,650,Binny Mill APMC
+2025-09-17,Bangarpet APMC,Kolar,Tomato,Tomato,Local,13.3000,850,Binny Mill APMC
+2025-09-17,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,11.0000,300,Binny Mill APMC
+2025-09-17,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.0000,950,Binny Mill APMC
+2025-09-17,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,12.0000,650,Binny Mill APMC
+2025-09-18,Bangarpet APMC,Kolar,Tomato,Tomato,Local,11.3000,850,Binny Mill APMC
+2025-09-18,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,11.0000,300,Binny Mill APMC
+2025-09-18,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.6000,950,Binny Mill APMC
+2025-09-18,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,14.0000,650,Binny Mill APMC
+2025-09-19,Bangarpet APMC,Kolar,Tomato,Tomato,Local,20.0000,850,Binny Mill APMC
+2025-09-19,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,14.0000,300,Binny Mill APMC
+2025-09-19,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,12.0000,950,Binny Mill APMC
+2025-09-19,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,14.0000,650,Binny Mill APMC
+2025-09-20,Bangarpet APMC,Kolar,Tomato,Tomato,Local,10.0000,850,Binny Mill APMC
+2025-09-20,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,14.0000,300,Binny Mill APMC
+2025-09-20,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,12.0000,950,Binny Mill APMC
+2025-09-20,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,15.0000,650,Binny Mill APMC
+2025-09-21,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,20.0000,650,Binny Mill APMC
+2025-09-22,Bangarpet APMC,Kolar,Tomato,Tomato,Local,30.0000,850,Binny Mill APMC
+2025-09-22,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,16.0000,300,Binny Mill APMC
+2025-09-22,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,13.3000,950,Binny Mill APMC
+2025-09-22,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-09-23,Bangarpet APMC,Kolar,Tomato,Tomato,Local,20.0000,850,Binny Mill APMC
+2025-09-23,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,16.0000,300,Binny Mill APMC
+2025-09-23,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-09-24,Bangarpet APMC,Kolar,Tomato,Tomato,Local,20.0000,850,Binny Mill APMC
+2025-09-24,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,16.0000,300,Binny Mill APMC
+2025-09-24,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.0000,950,Binny Mill APMC
+2025-09-24,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,16.0000,650,Binny Mill APMC
+2025-09-25,Bangarpet APMC,Kolar,Tomato,Tomato,Local,20.0000,850,Binny Mill APMC
+2025-09-25,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,11.0000,300,Binny Mill APMC
+2025-09-25,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,8.0000,950,Binny Mill APMC
+2025-09-25,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,16.0000,650,Binny Mill APMC
+2025-09-26,Bangarpet APMC,Kolar,Tomato,Tomato,Local,10.0000,850,Binny Mill APMC
+2025-09-26,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,11.0000,300,Binny Mill APMC
+2025-09-26,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,15.0000,650,Binny Mill APMC
+2025-09-27,Bangarpet APMC,Kolar,Tomato,Tomato,Local,16.0000,850,Binny Mill APMC
+2025-09-27,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,16.0000,650,Binny Mill APMC
+2025-09-29,Bangarpet APMC,Kolar,Tomato,Tomato,Local,16.0000,850,Binny Mill APMC
+2025-09-29,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,26.0000,300,Binny Mill APMC
+2025-09-29,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,15.0000,650,Binny Mill APMC
+2025-09-30,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,26.0000,300,Binny Mill APMC
+2025-09-30,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,16.0000,650,Binny Mill APMC
+2025-10-01,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,12.0000,650,Binny Mill APMC
+2025-10-02,Bangarpet APMC,Kolar,Tomato,Tomato,Local,10.0000,850,Binny Mill APMC
+2025-10-02,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,12.0000,950,Binny Mill APMC
+2025-10-02,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,10.0000,650,Binny Mill APMC
+2025-10-03,Bangarpet APMC,Kolar,Tomato,Tomato,Local,9.0000,850,Binny Mill APMC
+2025-10-03,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,18.0000,300,Binny Mill APMC
+2025-10-03,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.0000,950,Binny Mill APMC
+2025-10-03,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,14.0000,650,Binny Mill APMC
+2025-10-04,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,17.0000,300,Binny Mill APMC
+2025-10-04,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.6000,950,Binny Mill APMC
+2025-10-04,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,15.0000,650,Binny Mill APMC
+2025-10-05,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.0000,950,Binny Mill APMC
+2025-10-05,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,14.0000,650,Binny Mill APMC
+2025-10-06,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,16.0000,300,Binny Mill APMC
+2025-10-06,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.0000,950,Binny Mill APMC
+2025-10-06,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,15.0000,650,Binny Mill APMC
+2025-10-07,Bangarpet APMC,Kolar,Tomato,Tomato,Local,8.0000,850,Binny Mill APMC
+2025-10-07,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,12.0000,650,Binny Mill APMC
+2025-10-08,Bangarpet APMC,Kolar,Tomato,Tomato,Local,7.1000,850,Binny Mill APMC
+2025-10-08,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,16.0000,300,Binny Mill APMC
+2025-10-08,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,16.0000,650,Binny Mill APMC
+2025-10-09,Bangarpet APMC,Kolar,Tomato,Tomato,Local,10.0000,850,Binny Mill APMC
+2025-10-09,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,16.0000,300,Binny Mill APMC
+2025-10-09,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,15.0000,650,Binny Mill APMC
+2025-10-10,Bangarpet APMC,Kolar,Tomato,Tomato,Local,12.0000,850,Binny Mill APMC
+2025-10-10,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.0000,950,Binny Mill APMC
+2025-10-10,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,14.0000,650,Binny Mill APMC
+2025-10-11,Bangarpet APMC,Kolar,Tomato,Tomato,Local,9.0000,850,Binny Mill APMC
+2025-10-11,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.0000,950,Binny Mill APMC
+2025-10-12,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,15.0000,650,Binny Mill APMC
+2025-10-13,Bangarpet APMC,Kolar,Tomato,Tomato,Local,10.0000,850,Binny Mill APMC
+2025-10-13,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,12.0000,300,Binny Mill APMC
+2025-10-13,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.6000,950,Binny Mill APMC
+2025-10-13,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,15.0000,650,Binny Mill APMC
+2025-10-14,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,15.0000,300,Binny Mill APMC
+2025-10-14,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.0000,950,Binny Mill APMC
+2025-10-14,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,16.0000,650,Binny Mill APMC
+2025-10-15,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,14.0000,300,Binny Mill APMC
+2025-10-15,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,11.3000,950,Binny Mill APMC
+2025-10-15,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,16.0000,650,Binny Mill APMC
+2025-10-16,Bangarpet APMC,Kolar,Tomato,Tomato,Local,10.0000,850,Binny Mill APMC
+2025-10-16,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,15.0000,300,Binny Mill APMC
+2025-10-16,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,12.0000,650,Binny Mill APMC
+2025-10-17,Bangarpet APMC,Kolar,Tomato,Tomato,Local,10.0000,850,Binny Mill APMC
+2025-10-17,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,15.0000,300,Binny Mill APMC
+2025-10-17,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,12.5000,650,Binny Mill APMC
+2025-10-18,Bangarpet APMC,Kolar,Tomato,Tomato,Local,10.0000,850,Binny Mill APMC
+2025-10-18,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,14.0000,300,Binny Mill APMC
+2025-10-18,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,13.3300,950,Binny Mill APMC
+2025-10-18,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,12.0000,650,Binny Mill APMC
+2025-10-19,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,14.0000,650,Binny Mill APMC
+2025-10-20,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,15.0000,650,Binny Mill APMC
+2025-10-23,Bangarpet APMC,Kolar,Tomato,Tomato,Local,10.0000,850,Binny Mill APMC
+2025-10-23,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,16.0000,300,Binny Mill APMC
+2025-10-24,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,17.0000,300,Binny Mill APMC
+2025-10-28,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,21.0000,300,Binny Mill APMC
+2025-10-28,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,13.3000,950,Binny Mill APMC
+2025-10-30,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,22.0000,300,Binny Mill APMC
+2025-11-02,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,10.0000,950,Binny Mill APMC
+2025-11-03,Bangarpet APMC,Kolar,Tomato,Tomato,Local,10.0000,850,Binny Mill APMC
+2025-12-03,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,35.0000,650,Binny Mill APMC
+2025-12-04,Bangarpet APMC,Kolar,Tomato,Tomato,Local,25.0000,850,Binny Mill APMC
+2025-12-04,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,32.0000,650,Binny Mill APMC
+2025-12-07,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,25.0000,650,Binny Mill APMC
+2025-12-08,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,15.3000,950,Binny Mill APMC
+2025-12-08,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-12-09,Bangarpet APMC,Kolar,Tomato,Tomato,Local,10.0000,850,Binny Mill APMC
+2025-12-09,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,14.6000,950,Binny Mill APMC
+2025-12-09,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-12-10,Bangarpet APMC,Kolar,Tomato,Tomato,Local,15.0000,850,Binny Mill APMC
+2025-12-13,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,30.0000,650,Binny Mill APMC
+2025-12-15,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,34.0000,300,Binny Mill APMC
+2025-12-15,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,17.3000,950,Binny Mill APMC
+2025-12-15,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,45.0000,650,Binny Mill APMC
+2025-12-16,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,50.0000,650,Binny Mill APMC
+2025-12-17,Bangarpet APMC,Kolar,Tomato,Tomato,Local,17.0000,850,Binny Mill APMC
+2025-12-17,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,45.0000,650,Binny Mill APMC
+2025-12-18,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,46.0000,650,Binny Mill APMC
+2025-12-19,Bangarpet APMC,Kolar,Tomato,Tomato,Local,17.0000,850,Binny Mill APMC
+2025-12-19,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,36.0000,300,Binny Mill APMC
+2025-12-20,Bangarpet APMC,Kolar,Tomato,Tomato,Local,20.0000,850,Binny Mill APMC
+2025-12-20,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,36.0000,300,Binny Mill APMC
+2025-12-23,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,21.3000,950,Binny Mill APMC
+2025-12-27,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,60.0000,650,Binny Mill APMC
+2025-12-29,Bangarpet APMC,Kolar,Tomato,Tomato,Local,23.0000,850,Binny Mill APMC
+2025-12-29,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,37.0000,300,Binny Mill APMC
+2025-12-30,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,43.0000,300,Binny Mill APMC
+2025-12-30,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,21.3000,950,Binny Mill APMC
+2025-12-30,Ramanagara APMC,Ramanagara (Bengaluru South in AGMARKNET),Tomato,Tomato,Local,50.0000,650,Binny Mill APMC
+2025-12-31,Bangarpet APMC,Kolar,Tomato,Tomato,Local,20.0000,850,Binny Mill APMC
+2025-12-31,Binny Mill APMC,Bengaluru Urban,Tomato,Tomato,Local,47.0000,300,Binny Mill APMC
+2025-12-31,Chintamani APMC,Chikkaballapur,Tomato,Tomato,Local,21.3000,950,Binny Mill APMC
