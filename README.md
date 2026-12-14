@@ -1,6 +1,8 @@
 # Bengaluru Grocery Sourcing
 
-**Version 1 · Business analytics case study**
+**Final Version · Business analytics case study**
+
+[Open the live dashboard](https://vignesh2139.github.io/bengaluru-grocery-sourcing/) · [What's new](#whats-new)
 
 ## Problem
 
@@ -12,7 +14,14 @@ This project compares tomatoes, onions, and potatoes across five Karnataka whole
 
 **Data:** 1,049 usable market-price observations · 5 markets · 3 vegetables · 2025 historical snapshot
 
-![Version 1 dashboard showing reported wholesale prices and total cost for a sample tomato order](docs/dashboard-preview.png)
+![Dashboard showing reported wholesale prices and total cost for a sample tomato order](docs/dashboard-preview.png)
+
+## What's new
+
+- Redesigned the dashboard around the sourcing decision, with a market ranking and cost bars that separate produce from transport.
+- Added a fare selector to compare base estimates with fares 25% lower or higher, and a quantity chart showing where the cheapest market changes.
+- Added a coverage panel that separates reported dates from dates with enough matching prices for a comparison. The historical replay uses the chosen transport scenario and only dates before the selected reporting date.
+- Added a browser demo alongside the downloadable HTML dashboard. The underlying 2025 dataset and baseline comparison are unchanged.
 
 ## What the analysis found
 
@@ -28,9 +37,9 @@ These are historical comparisons based on assumed transport costs, not realised 
 
 ## Try the dashboard
 
-1. Download the repository as a ZIP and extract it.
-2. Open [`OPEN_DASHBOARD.html`](OPEN_DASHBOARD.html) from the extracted folder in your browser. No account, installation, or live connection is needed.
-3. Choose **Tomato / FAQ** and **2 January 2025**. Binny Mill is cheaper at **50 kg**; Chintamani is cheaper at **100 kg**. Under the stated fares, the two totals tie at **81.25 kg**.
+1. [Open the live dashboard](https://vignesh2139.github.io/bengaluru-grocery-sourcing/) in your browser. To use it offline, download the repository ZIP, extract it, and open `OPEN_DASHBOARD.html`.
+2. Choose **Tomato / FAQ** and **2 January 2025**. Binny Mill is cheaper at **50 kg**; Chintamani is cheaper at **100 kg**. Under the base fares, the two totals tie at **81.25 kg**.
+3. Select **Try the tomato comparison**. For that example at **100 kg**, Chintamani leads under the base fares; Binny Mill leads when fares rise **25%**.
 
 ## Data and approach
 
@@ -49,7 +58,7 @@ These are historical comparisons based on assumed transport costs, not realised 
 | Python | Runs the same SQL in one command and rebuilds the CSVs and dashboard from the source extract |
 | HTML, CSS, JavaScript | Makes the quantity calculator interactive and keeps the dashboard usable offline without requiring readers to install a BI tool |
 
-The project includes Tableau-ready data and an [optional workbook guide](dashboard/TABLEAU_BUILD.md), but Version 1 is a browser dashboard, not a published Tableau workbook.
+The project includes Tableau-ready data and an [optional workbook guide](dashboard/TABLEAU_BUILD.md), but the dashboard runs in a browser, not a published Tableau workbook.
 
 ## Reproduce the results
 
@@ -73,4 +82,4 @@ The build reads the included 2025 source extract and rebuilds the result CSVs an
 
 ## Scope and limitations
 
-Version 1 uses fixed historical prices, not live quotes. Transport is illustrative and excludes handling, spoilage, and market fees. A market is not ranked if no matching price was reported. The results compare one vegetable per trip, not a combined grocery order.
+This project uses fixed historical prices, not live quotes. Transport is illustrative and excludes handling, spoilage, and market fees. A market is not ranked if no matching price was reported. The results compare one vegetable per trip, not a combined grocery order.
