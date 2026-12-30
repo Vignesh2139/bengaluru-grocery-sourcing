@@ -12,6 +12,8 @@ A Bengaluru grocery buyer can see a lower wholesale price in a neighbouring mark
 
 This project compares tomatoes, onions, and potatoes across five Karnataka wholesale markets for delivery to **Majestic, Bengaluru**. It matches prices by date, variety, and grade, adds estimated transport, and shows the order quantity at which a farther market becomes cheaper. The dashboard makes that trade-off visible without asking the reader to recalculate it by hand.
 
+Total delivered cost = (Wholesale price per kg × Order quantity in kg) + Estimated transport cost.
+
 **Data:** 1,049 usable market-price observations · 5 markets · 3 vegetables · 2025 historical snapshot
 
 ![Dashboard showing reported wholesale prices and total cost for a sample tomato order](docs/dashboard-preview.png)
