@@ -64,7 +64,7 @@ The project includes Tableau-ready data and an [optional workbook guide](dashboa
 
 ## Reproduce the results
 
-Run these commands from the project folder with Python 3:
+Run these commands from the project folder with Python 3 (macOS/Linux; on Windows PowerShell, use `./.venv/Scripts/Activate.ps1` instead of the activation command below):
 
 ```sh
 python3 -m venv .venv
